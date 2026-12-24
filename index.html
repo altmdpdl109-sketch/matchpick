@@ -282,4 +282,303 @@
       color: var(--muted);
       font-size: 14px;
     }
-    @media (max-width:
+    @media (max-width: 520px) {
+      header { flex-direction: column; align-items: flex-start; }
+      .meta { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">MATCHPICK</div>
+        <div class="title">
+          <h1>매치픽 프로토 배당판</h1>
+          <p id="roundText">회차 불러오는 중...</p>
+        </div>
+      </div>
+      <div class="meta">
+        <div>업데이트: <strong id="updatedAt">-</strong></div>
+        <div>경기전: <strong id="totalCount">-</strong></div>
+      </div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="tabGames">경기전 배당표</button>
+      <button class="tab-btn" id="tabChanges">배당·기준점 변동 <span id="changeBadge"></span></button>
+    </div>
+
+    <div id="gamesView">
+      <div class="panel">
+        <div class="search-row">
+          <input id="searchInput" type="search" placeholder="경기번호(0125), 팀명, 리그 검색" />
+          <button class="toggle-btn active" id="preOnlyBtn">경기전만</button>
+          <button class="toggle-btn dark" id="viewModeBtn">PC 표 보기</button>
+        </div>
+        <div class="chips" id="sportChips"></div>
+        <div class="divider"></div>
+        <div class="chips" id="leagueChips"></div>
+        <div class="divider"></div>
+        <div class="chips" id="typeChips"></div>
+      </div>
+
+      <div class="count-bar">
+        <span id="filteredCount">0경기 표시 중</span>
+        <span>↑ 상승 · ↓ 하락</span>
+      </div>
+      <div id="gamesContainer"></div>
+    </div>
+
+    <div id="changesView" style="display:none;">
+      <div class="list" id="changesList"></div>
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      data: null,
+      tab: "games",
+      sport: "all",
+      league: "all",
+      type: "all",
+      preOnly: true,
+      viewMode: window.innerWidth >= 768 ? "table" : "card",
+      query: ""
+    };
+
+    const SPORT_LABELS = {
+      all: "전체 종목",
+      basketball: "농구",
+      volleyball: "배구",
+      soccer: "축구",
+      baseball: "야구"
+    };
+
+    const TYPE_LABELS = {
+      all: "전체 유형",
+      normal: "일반",
+      handicap: "핸디캡",
+      total: "언오버",
+      sum: "SUM"
+    };
+
+    function fmtOdd(val, dir) {
+      if (val === null || val === undefined) return "-";
+      const arrow = dir === "up" ? " ↑" : dir === "down" ? " ↓" : "";
+      return Number(val).toFixed(2) + arrow;
+    }
+
+    function renderOddBox(label, val, dir, rawText) {
+      const cls = dir === "up" ? "up" : dir === "down" ? "down" : "";
+      const display = rawText !== undefined ? rawText : fmtOdd(val, dir);
+      return `
+        <div class="odd-box ${cls}">
+          <span class="lbl">${label}</span>
+          <span class="val">${display}</span>
+        </div>
+      `;
+    }
+
+    function renderChips() {
+      const sportEl = document.getElementById("sportChips");
+      sportEl.innerHTML = Object.entries(SPORT_LABELS).map(([k, lbl]) => `
+        <button class="chip ${state.sport === k ? "active" : ""}" data-sport="${k}">${lbl}</button>
+      `).join("");
+      sportEl.querySelectorAll("button").forEach(b => {
+        b.onclick = () => { state.sport = b.dataset.sport; state.league = "all"; render(); };
+      });
+
+      const leagueEl = document.getElementById("leagueChips");
+      const leagues = state.data?.leagues || {};
+      leagueEl.innerHTML = [
+        `<button class="chip league ${state.league === "all" ? "active" : ""}" data-league="all">전체 리그</button>`,
+        ...Object.entries(leagues).map(([lg, cnt]) =>
+          `<button class="chip league ${state.league === lg ? "active" : ""}" data-league="${lg}">${lg} (${cnt})</button>`
+        )
+      ].join("");
+      leagueEl.querySelectorAll("button").forEach(b => {
+        b.onclick = () => { state.league = b.dataset.league; render(); };
+      });
+
+      const typeEl = document.getElementById("typeChips");
+      const typeCounts = state.data?.types || {};
+      typeEl.innerHTML = Object.entries(TYPE_LABELS).map(([k, lbl]) => {
+        const cnt = k === "all" ? "" : (typeCounts[k] ? ` (${typeCounts[k]})` : "");
+        return `<button class="chip ${state.type === k ? "active" : ""}" data-type="${k}">${lbl}${cnt}</button>`;
+      }).join("");
+      typeEl.querySelectorAll("button").forEach(b => {
+        b.onclick = () => { state.type = b.dataset.type; render(); };
+      });
+    }
+
+    function renderGames() {
+      const games = state.data?.games || [];
+      const q = state.query.trim().toLowerCase();
+
+      const filtered = games.filter(g => {
+        if (state.preOnly && !(g.status || "").includes("경기전")) return false;
+        if (state.sport !== "all" && g.sport !== state.sport) return false;
+        if (state.league !== "all" && g.league !== state.league) return false;
+        if (state.type !== "all" && g.bet_type !== state.type) return false;
+        if (q) {
+          const hay = `${g.no} ${g.league} ${g.matchup} ${g.bet_label} ${g.line}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("filteredCount").textContent = `${filtered.length}경기 표시 중`;
+      const container = document.getElementById("gamesContainer");
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty">조건에 맞는 경기가 없습니다.</div>`;
+        return;
+      }
+
+      if (state.viewMode === "table") {
+        container.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>번호</th>
+                  <th>일시</th>
+                  <th>리그</th>
+                  <th>유형/기준</th>
+                  <th style="text-align:left;">매치업</th>
+                  <th>승/언더</th>
+                  <th>무/기준</th>
+                  <th>패/오버</th>
+                  <th style="text-align:left;">배당 변경</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${filtered.map(g => {
+                  const isNormal = g.bet_type === "normal";
+                  const isMidLine = g.bet_type === "total" || g.bet_type === "handicap";
+                  const o = g.odds || {};
+                  const wCls = o.win_dir === "up" ? "up" : o.win_dir === "down" ? "down" : "";
+                  const lCls = o.lose_dir === "up" ? "up" : o.lose_dir === "down" ? "down" : "";
+                  const midVal = isMidLine ? (g.line || "-") : fmtOdd(o.draw, o.draw_dir);
+                  return `
+                    <tr>
+                      <td><span class="no-badge">${g.no || "-"}</span></td>
+                      <td class="time">${g.time || ""}</td>
+                      <td><span class="league-badge">${g.league || "-"}</span></td>
+                      <td>
+                        <span class="type-badge ${isNormal ? "normal" : ""}">${g.bet_label || "일반"}</span>
+                        ${g.single_ok ? `<span class="single-badge">한</span>` : ""}
+                      </td>
+                      <td class="match-cell">${g.matchup || "-"}</td>
+                      <td class="odd-cell ${wCls}">${fmtOdd(o.win, o.win_dir)}</td>
+                      <td class="mid-cell">${midVal}</td>
+                      <td class="odd-cell ${lCls}">${fmtOdd(o.lose, o.lose_dir)}</td>
+                      <td class="hist-cell">${g.history || "-"}</td>
+                    </tr>
+                  `;
+                }).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = `<div class="list">` + filtered.map(g => {
+        const isNormal = g.bet_type === "normal";
+        const isTotal = g.bet_type === "total";
+        const isHandi = g.bet_type === "handicap";
+        const o = g.odds || {};
+        const winLabel = isTotal ? "언더" : g.bet_type === "sum" ? "홀" : "승";
+        const midLabel = isTotal ? "기준점" : isHandi ? "핸디" : "무";
+        const loseLabel = isTotal ? "오버" : g.bet_type === "sum" ? "짝" : "패";
+        const midOverride = (isTotal || isHandi) ? (g.line || "-") : undefined;
+
+        return `
+          <article class="card">
+            <div class="card-top">
+              <div class="badges">
+                <span class="no-badge">${g.no || "-"}</span>
+                <span class="league-badge">${g.league || "-"}</span>
+                <span class="type-badge ${isNormal ? "normal" : ""}">${g.bet_label || "일반"}</span>
+                ${g.single_ok ? `<span class="single-badge">한경기</span>` : ""}
+                <span class="time">${g.time || ""}</span>
+              </div>
+              <span class="status">${g.status || "경기전"}</span>
+            </div>
+            <div class="matchup">${g.matchup || "-"}</div>
+            <div class="odds-grid">
+              ${renderOddBox(winLabel, o.win, o.win_dir)}
+              ${renderOddBox(midLabel, o.draw, o.draw_dir, midOverride)}
+              ${renderOddBox(loseLabel, o.lose, o.lose_dir)}
+            </div>
+            ${g.history ? `<div class="history-line">${g.history}</div>` : ""}
+          </article>
+        `;
+      }).join("") + `</div>`;
+    }
+
+    function renderChanges() {
+      const changes = state.data?.changes || [];
+      document.getElementById("changeBadge").textContent = changes.length ? `(${changes.length})` : "";
+      const el = document.getElementById("changesList");
+      if (!changes.length) {
+        el.innerHTML = `<div class="empty">아직 기록된 배당·기준점 변동이 없습니다.</div>`;
+        return;
+      }
+      el.innerHTML = changes.map(c => `
+        <article class="change-item">
+          <div class="change-top">
+            <span class="no-badge">${c.no}</span>
+            <span class="league-badge">${c.league}</span>
+            <span class="time">${c.at || ""}</span>
+          </div>
+          <div style="font-size:14px;font-weight:700;margin-bottom:4px;">${c.matchup}</div>
+          <div class="change-diff">${c.diff}</div>
+        </article>
+      `).join("");
+    }
+
+    function render() {
+      if (!state.data) return;
+      document.getElementById("roundText").textContent = state.data.round || "프로토 승부식";
+      document.getElementById("updatedAt").textContent = state.data.updated_at || "-";
+      document.getElementById("totalCount").textContent = `${state.data.total || 0}경기`;
+      document.getElementById("gamesView").style.display = state.tab === "games" ? "" : "none";
+      document.getElementById("changesView").style.display = state.tab === "changes" ? "" : "none";
+      document.getElementById("tabGames").classList.toggle("active", state.tab === "games");
+      document.getElementById("tabChanges").classList.toggle("active", state.tab === "changes");
+      document.getElementById("preOnlyBtn").classList.toggle("active", state.preOnly);
+      const vb = document.getElementById("viewModeBtn");
+      vb.classList.toggle("active", state.viewMode === "table");
+      vb.textContent = state.viewMode === "table" ? "모바일 카드 보기" : "PC 표 보기";
+      renderChips();
+      renderGames();
+      renderChanges();
+    }
+
+    document.getElementById("tabGames").onclick = () => { state.tab = "games"; render(); };
+    document.getElementById("tabChanges").onclick = () => { state.tab = "changes"; render(); };
+    document.getElementById("preOnlyBtn").onclick = () => { state.preOnly = !state.preOnly; render(); };
+    document.getElementById("viewModeBtn").onclick = () => {
+      state.viewMode = state.viewMode === "table" ? "card" : "table";
+      render();
+    };
+    document.getElementById("searchInput").oninput = (e) => { state.query = e.target.value; renderGames(); };
+
+    async function load() {
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("data.json 로드 실패");
+        state.data = await res.json();
+        render();
+      } catch (err) {
+        document.getElementById("gamesContainer").innerHTML = `<div class="empty">데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</div>`;
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>
