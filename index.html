@@ -345,8 +345,10 @@
     <div id="hojaeView" style="display:none;">
       <div class="section-title">디코봇 알림</div>
       <div class="list" id="alertsList"></div>
-      <div class="section-title">호재 TOP 5 (해외 배당 비교)</div>
+      <div class="section-title">오전 호재 TOP 5 (해외 배당 비교)</div>
       <div class="list" id="hojaeList"></div>
+      <div class="section-title">오후 주목 TOP 5 (14:00~23:59)</div>
+      <div class="list" id="hojaePmList"></div>
       <div class="section-title">결장자 (확정/유력)</div>
       <div class="list" id="injuriesList"></div>
     </div>
@@ -595,7 +597,7 @@
       const list = state.data?.hojae || [];
       const el = document.getElementById("hojaeList");
       if (!list.length) {
-        el.innerHTML = `<div class="empty">아직 불러온 호재 TOP 5 데이터가 없습니다.</div>`;
+        el.innerHTML = `<div class="empty">아직 불러온 오전 호재 TOP 5 데이터가 없습니다.</div>`;
       } else {
         el.innerHTML = list.map((h, i) => `
           <article class="card hojae">
@@ -609,6 +611,30 @@
             </div>
             <div class="matchup">${h.matchup || "-"}</div>
             <div class="history-line" style="background:#F3F4F6;color:#111827;">${h.side || ""} · ${h.note || ""}</div>
+          </article>
+        `).join("");
+      }
+
+      const pmList = state.data?.hojae_pm || [];
+      const pmEl = document.getElementById("hojaePmList");
+      if (!pmList.length) {
+        pmEl.innerHTML = `<div class="empty">현재 예정된 오후(14:00~23:59) 추천 경기가 없습니다.</div>`;
+      } else {
+        pmEl.innerHTML = pmList.map((p, i) => `
+          <article class="card hojae">
+            <div class="card-top">
+              <div class="badges">
+                <span class="no-badge">PM ${i + 1}</span>
+                <span class="no-badge" style="background:var(--blue);">${p.no}</span>
+                <span class="league-badge">${p.league || "-"}</span>
+                <span class="type-badge normal">${p.bet_label || "일반"}</span>
+                ${p.single_ok ? `<span class="single-badge">한경기</span>` : ""}
+                <span class="time">${p.time || ""}</span>
+              </div>
+              <span class="type-badge">추천 ${p.pick}</span>
+            </div>
+            <div class="matchup">${p.matchup || "-"}</div>
+            <div class="history-line" style="background:#F3F4F6;color:#111827;">선정 근거: ${p.reason} (${p.score}점)</div>
           </article>
         `).join("");
       }
