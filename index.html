@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>매치픽 · 프로토 승부식 실시간 배당판</title>
+  <title>매치픽 · 프로토 승부식 · 호재 · 디코 알림 · 조합</title>
   <style>
     :root {
       --bg: #F5F7FA;
@@ -26,11 +26,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
       -webkit-font-smoothing: antialiased;
     }
-    .wrap {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 16px 14px 48px;
-    }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 16px 14px 140px; }
     header {
       background: var(--card);
       border: 1px solid var(--line);
@@ -53,7 +49,7 @@
       padding: 6px 10px;
       border-radius: 8px;
     }
-    .title h1 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+    .title h1 { margin: 0; font-size: 18px; font-weight: 800; }
     .title p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
     .meta { text-align: right; font-size: 12px; color: var(--muted); line-height: 1.5; }
     .meta strong { color: var(--ink); font-weight: 700; }
@@ -63,8 +59,8 @@
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 12px;
-      padding: 10px 12px;
-      font-size: 14px;
+      padding: 10px 8px;
+      font-size: 13px;
       font-weight: 700;
       color: var(--muted);
       cursor: pointer;
@@ -77,10 +73,11 @@
       padding: 12px 14px;
       margin-bottom: 12px;
     }
+    .section-title { font-size: 14px; font-weight: 800; color: var(--ink); margin: 14px 2px 8px; }
     .search-row { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
     .search-row input {
       flex: 1;
-      min-width: 180px;
+      min-width: 170px;
       border: 1px solid var(--line);
       border-radius: 10px;
       padding: 9px 12px;
@@ -101,16 +98,7 @@
       cursor: pointer;
       white-space: nowrap;
     }
-    .toggle-btn.active {
-      background: var(--blue-bg);
-      border-color: var(--blue);
-      color: var(--blue);
-    }
-    .toggle-btn.dark.active {
-      background: var(--black);
-      border-color: var(--black);
-      color: #fff;
-    }
+    .toggle-btn.active { background: var(--black); border-color: var(--black); color: #fff; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; }
     .chip {
       border: 1px solid var(--line);
@@ -141,6 +129,8 @@
       border-radius: 14px;
       padding: 12px 14px;
     }
+    .card.hojae { border-left-color: var(--black); }
+    .card.alert-featured { border-left-color: var(--red); }
     .card-top {
       display: flex;
       align-items: center;
@@ -179,6 +169,7 @@
       display: inline-block;
     }
     .type-badge.normal { background: var(--soft); color: var(--muted); }
+    .type-badge.blue { background: var(--blue-bg); color: var(--blue); }
     .single-badge {
       background: var(--black);
       color: #fff;
@@ -189,34 +180,27 @@
       display: inline-block;
     }
     .time { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-    .status {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: var(--blue-bg);
-      color: var(--blue);
-    }
-    .matchup {
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--ink);
-      margin-bottom: 10px;
-    }
+    .matchup { font-size: 15px; font-weight: 800; color: var(--ink); margin-bottom: 10px; }
     .odds-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-    .odd-box {
+    .odd-btn {
       border: 1px solid var(--line);
       background: #FAFBFC;
       border-radius: 9px;
-      padding: 7px 6px;
+      padding: 8px 6px;
       text-align: center;
+      cursor: pointer;
+      width: 100%;
+      font-family: inherit;
     }
-    .odd-box .lbl { display: block; font-size: 10px; color: var(--muted); margin-bottom: 2px; }
-    .odd-box .val { font-size: 14px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
-    .odd-box.up { background: var(--red-bg); border-color: #F5C6C6; }
-    .odd-box.up .val { color: var(--red); }
-    .odd-box.down { background: var(--blue-bg); border-color: #C7E0F4; }
-    .odd-box.down .val { color: var(--blue); }
+    .odd-btn:disabled { cursor: default; opacity: 0.7; }
+    .odd-btn .lbl { display: block; font-size: 10px; color: var(--muted); margin-bottom: 2px; }
+    .odd-btn .val { font-size: 14px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .odd-btn.up { background: var(--red-bg); border-color: #F5C6C6; }
+    .odd-btn.up .val { color: var(--red); }
+    .odd-btn.down { background: var(--blue-bg); border-color: #C7E0F4; }
+    .odd-btn.down .val { color: var(--blue); }
+    .odd-btn.picked { background: var(--black) !important; border-color: var(--black) !important; }
+    .odd-btn.picked .lbl, .odd-btn.picked .val { color: #fff !important; }
     .history-line {
       margin-top: 8px;
       padding: 6px 9px;
@@ -227,18 +211,8 @@
       font-weight: 600;
       line-height: 1.45;
     }
-    .table-wrap {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      overflow-x: auto;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 820px;
-      font-size: 13px;
-    }
+    .table-wrap { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 860px; font-size: 13px; }
     thead th {
       background: var(--black);
       color: #fff;
@@ -247,23 +221,64 @@
       padding: 10px 8px;
       text-align: center;
       white-space: nowrap;
-      position: sticky;
-      top: 0;
     }
-    tbody td {
-      border-bottom: 1px solid var(--line);
-      padding: 9px 8px;
-      text-align: center;
-      vertical-align: middle;
-    }
+    tbody td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: center; vertical-align: middle; }
     tbody tr:last-child td { border-bottom: none; }
     tbody tr:hover { background: #F9FAFB; }
     td.match-cell { text-align: left; font-weight: 700; white-space: nowrap; }
-    td.odd-cell { font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
-    td.odd-cell.up { color: var(--red); background: var(--red-bg); }
-    td.odd-cell.down { color: var(--blue); background: var(--blue-bg); }
     td.mid-cell { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; background: #FAFBFC; }
-    td.hist-cell { text-align: left; font-size: 11px; color: var(--red); font-weight: 600; max-width: 240px; }
+    td.hist-cell { text-align: left; font-size: 11px; color: var(--red); font-weight: 600; max-width: 220px; }
+    .t-odd {
+      border: 1px solid var(--line);
+      background: #FAFBFC;
+      border-radius: 7px;
+      padding: 5px 8px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      min-width: 66px;
+      font-variant-numeric: tabular-nums;
+      font-family: inherit;
+      color: var(--ink);
+    }
+    .t-odd.up { color: var(--red); background: var(--red-bg); border-color: #F5C6C6; }
+    .t-odd.down { color: var(--blue); background: var(--blue-bg); border-color: #C7E0F4; }
+    .t-odd.picked { background: var(--black) !important; border-color: var(--black) !important; color: #fff !important; }
+    .slip {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      background: var(--black);
+      color: #fff;
+      padding: 12px 14px;
+      box-shadow: 0 -6px 24px rgba(0,0,0,0.18);
+      z-index: 50;
+    }
+    .slip-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .slip-picks { font-size: 13px; font-weight: 700; color: #fff; }
+    .slip-sub { font-size: 11px; color: #D1D5DB; margin-top: 2px; }
+    .slip-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .slip-actions input {
+      width: 96px;
+      border: 1px solid #374151;
+      background: #1F2937;
+      color: #fff;
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .slip-btn { border: none; border-radius: 8px; padding: 7px 12px; font-size: 12px; font-weight: 800; cursor: pointer; }
+    .slip-btn.copy { background: var(--red); color: #fff; }
+    .slip-btn.clear { background: #374151; color: #fff; }
     .change-item {
       background: var(--card);
       border: 1px solid var(--line);
@@ -271,18 +286,16 @@
       border-radius: 12px;
       padding: 11px 14px;
     }
-    .change-top { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; flex-wrap: wrap; }
-    .change-diff { font-size: 13px; font-weight: 700; color: var(--red); line-height: 1.45; }
     .empty {
       background: var(--card);
       border: 1px dashed var(--line);
       border-radius: 14px;
-      padding: 32px 16px;
+      padding: 28px 16px;
       text-align: center;
       color: var(--muted);
-      font-size: 14px;
+      font-size: 13px;
     }
-    @media (max-width: 520px) {
+    @media (max-width: 560px) {
       header { flex-direction: column; align-items: flex-start; }
       .meta { text-align: left; }
     }
@@ -294,7 +307,7 @@
       <div class="brand">
         <div class="logo">MATCHPICK</div>
         <div class="title">
-          <h1>매치픽 프로토 배당판</h1>
+          <h1>매치픽 프로토 · 호재 · 알림 · 조합</h1>
           <p id="roundText">회차 불러오는 중...</p>
         </div>
       </div>
@@ -306,15 +319,15 @@
 
     <div class="tabs">
       <button class="tab-btn active" id="tabGames">경기전 배당표</button>
-      <button class="tab-btn" id="tabChanges">배당·기준점 변동 <span id="changeBadge"></span></button>
+      <button class="tab-btn" id="tabHojae">호재 · 디코 알림</button>
+      <button class="tab-btn" id="tabChanges">배당 변동 <span id="changeBadge"></span></button>
     </div>
 
     <div id="gamesView">
       <div class="panel">
         <div class="search-row">
           <input id="searchInput" type="search" placeholder="경기번호(0125), 팀명, 리그 검색" />
-          <button class="toggle-btn active" id="preOnlyBtn">경기전만</button>
-          <button class="toggle-btn dark" id="viewModeBtn">PC 표 보기</button>
+          <button class="toggle-btn" id="viewModeBtn">PC 표 보기</button>
         </div>
         <div class="chips" id="sportChips"></div>
         <div class="divider"></div>
@@ -322,16 +335,38 @@
         <div class="divider"></div>
         <div class="chips" id="typeChips"></div>
       </div>
-
       <div class="count-bar">
         <span id="filteredCount">0경기 표시 중</span>
-        <span>↑ 상승 · ↓ 하락</span>
+        <span>배당 눌러서 조합 추가 · ↑ 상승 · ↓ 하락</span>
       </div>
       <div id="gamesContainer"></div>
     </div>
 
+    <div id="hojaeView" style="display:none;">
+      <div class="section-title">디코봇 알림</div>
+      <div class="list" id="alertsList"></div>
+      <div class="section-title">호재 TOP 5 (해외 배당 비교)</div>
+      <div class="list" id="hojaeList"></div>
+      <div class="section-title">결장자 (확정/유력)</div>
+      <div class="list" id="injuriesList"></div>
+    </div>
+
     <div id="changesView" style="display:none;">
       <div class="list" id="changesList"></div>
+    </div>
+  </div>
+
+  <div class="slip" id="slipBar" style="display:none;">
+    <div class="slip-inner">
+      <div>
+        <div class="slip-picks" id="slipText">-</div>
+        <div class="slip-sub" id="slipMeta">-</div>
+      </div>
+      <div class="slip-actions">
+        <input type="number" id="stakeInput" value="10000" min="100" step="1000" />
+        <button class="slip-btn copy" id="copySlipBtn">한 줄 복사</button>
+        <button class="slip-btn clear" id="clearSlipBtn">비우기</button>
+      </div>
     </div>
   </div>
 
@@ -342,26 +377,13 @@
       sport: "all",
       league: "all",
       type: "all",
-      preOnly: true,
       viewMode: window.innerWidth >= 768 ? "table" : "card",
-      query: ""
+      query: "",
+      slip: []
     };
 
-    const SPORT_LABELS = {
-      all: "전체 종목",
-      basketball: "농구",
-      volleyball: "배구",
-      soccer: "축구",
-      baseball: "야구"
-    };
-
-    const TYPE_LABELS = {
-      all: "전체 유형",
-      normal: "일반",
-      handicap: "핸디캡",
-      total: "언오버",
-      sum: "SUM"
-    };
+    const SPORT_LABELS = { all: "전체 종목", basketball: "농구", volleyball: "배구", soccer: "축구", baseball: "야구" };
+    const TYPE_LABELS = { all: "전체 유형", normal: "일반", handicap: "핸디캡", total: "언오버", sum: "SUM", win5: "승⑤패" };
 
     function fmtOdd(val, dir) {
       if (val === null || val === undefined) return "-";
@@ -369,22 +391,54 @@
       return Number(val).toFixed(2) + arrow;
     }
 
-    function renderOddBox(label, val, dir, rawText) {
-      const cls = dir === "up" ? "up" : dir === "down" ? "down" : "";
-      const display = rawText !== undefined ? rawText : fmtOdd(val, dir);
-      return `
-        <div class="odd-box ${cls}">
-          <span class="lbl">${label}</span>
-          <span class="val">${display}</span>
-        </div>
-      `;
+    function shortNo(no) { return String(Number(no || 0)); }
+
+    function pickCode(g, sideLabel) {
+      const n = shortNo(g.no);
+      if (g.bet_type === "handicap" && g.line) return `${n}${sideLabel} (H ${g.line})`;
+      if (g.bet_type === "total" && g.line) return `${n}${sideLabel} (${g.line})`;
+      return `${n}${sideLabel}`;
+    }
+
+    function isPicked(no, side) {
+      return state.slip.some(p => p.no === no && p.side === side);
+    }
+
+    function togglePick(no, side, label, odd) {
+      if (!odd) return;
+      const idx = state.slip.findIndex(p => p.no === no);
+      if (idx >= 0 && state.slip[idx].side === side) {
+        state.slip.splice(idx, 1);
+      } else {
+        const g = (state.data?.games || []).find(x => x.no === no);
+        if (!g) return;
+        const item = { no, side, label, odd: Number(odd), text: pickCode(g, label) };
+        if (idx >= 0) state.slip[idx] = item;
+        else state.slip.push(item);
+      }
+      renderGames();
+      renderSlip();
+    }
+
+    function sideLabels(bt) {
+      if (bt === "total") return ["언더", "기준점", "오버"];
+      if (bt === "sum") return ["홀", "-", "짝"];
+      if (bt === "win5") return ["승", "5", "패"];
+      if (bt === "handicap") return ["승", "핸디", "패"];
+      return ["승", "무", "패"];
+    }
+
+    function badgeClass(bt) {
+      if (bt === "normal") return "type-badge normal";
+      if (bt === "total" || bt === "sum" || bt === "win5") return "type-badge blue";
+      return "type-badge";
     }
 
     function renderChips() {
       const sportEl = document.getElementById("sportChips");
-      sportEl.innerHTML = Object.entries(SPORT_LABELS).map(([k, lbl]) => `
-        <button class="chip ${state.sport === k ? "active" : ""}" data-sport="${k}">${lbl}</button>
-      `).join("");
+      sportEl.innerHTML = Object.entries(SPORT_LABELS).map(([k, lbl]) =>
+        `<button class="chip ${state.sport === k ? "active" : ""}" data-sport="${k}">${lbl}</button>`
+      ).join("");
       sportEl.querySelectorAll("button").forEach(b => {
         b.onclick = () => { state.sport = b.dataset.sport; state.league = "all"; render(); };
       });
@@ -415,9 +469,7 @@
     function renderGames() {
       const games = state.data?.games || [];
       const q = state.query.trim().toLowerCase();
-
       const filtered = games.filter(g => {
-        if (state.preOnly && !(g.status || "").includes("경기전")) return false;
         if (state.sport !== "all" && g.sport !== state.sport) return false;
         if (state.league !== "all" && g.league !== state.league) return false;
         if (state.type !== "all" && g.bet_type !== state.type) return false;
@@ -430,7 +482,6 @@
 
       document.getElementById("filteredCount").textContent = `${filtered.length}경기 표시 중`;
       const container = document.getElementById("gamesContainer");
-
       if (!filtered.length) {
         container.innerHTML = `<div class="empty">조건에 맞는 경기가 없습니다.</div>`;
         return;
@@ -447,33 +498,36 @@
                   <th>리그</th>
                   <th>유형/기준</th>
                   <th style="text-align:left;">매치업</th>
-                  <th>승/언더</th>
-                  <th>무/기준</th>
-                  <th>패/오버</th>
+                  <th>승/언더/홀</th>
+                  <th>무/5/기준</th>
+                  <th>패/오버/짝</th>
                   <th style="text-align:left;">배당 변경</th>
                 </tr>
               </thead>
               <tbody>
                 ${filtered.map(g => {
-                  const isNormal = g.bet_type === "normal";
-                  const isMidLine = g.bet_type === "total" || g.bet_type === "handicap";
+                  const [wL, dL, lL] = sideLabels(g.bet_type);
                   const o = g.odds || {};
-                  const wCls = o.win_dir === "up" ? "up" : o.win_dir === "down" ? "down" : "";
-                  const lCls = o.lose_dir === "up" ? "up" : o.lose_dir === "down" ? "down" : "";
-                  const midVal = isMidLine ? (g.line || "-") : fmtOdd(o.draw, o.draw_dir);
+                  const isMidLine = g.bet_type === "total" || g.bet_type === "handicap";
+                  const wCls = `${o.win_dir || ""} ${isPicked(g.no, "win") ? "picked" : ""}`;
+                  const dCls = `${o.draw_dir || ""} ${isPicked(g.no, "draw") ? "picked" : ""}`;
+                  const lCls = `${o.lose_dir || ""} ${isPicked(g.no, "lose") ? "picked" : ""}`;
+                  const midCell = isMidLine
+                    ? `<td class="mid-cell">${g.line || "-"}</td>`
+                    : (o.draw ? `<td><button class="t-odd ${dCls}" data-no="${g.no}" data-side="draw" data-lbl="${dL}" data-odd="${o.draw}">${fmtOdd(o.draw, o.draw_dir)}</button></td>` : `<td class="mid-cell">-</td>`);
                   return `
                     <tr>
                       <td><span class="no-badge">${g.no || "-"}</span></td>
                       <td class="time">${g.time || ""}</td>
                       <td><span class="league-badge">${g.league || "-"}</span></td>
                       <td>
-                        <span class="type-badge ${isNormal ? "normal" : ""}">${g.bet_label || "일반"}</span>
+                        <span class="${badgeClass(g.bet_type)}">${g.bet_label || "일반"}</span>
                         ${g.single_ok ? `<span class="single-badge">한</span>` : ""}
                       </td>
                       <td class="match-cell">${g.matchup || "-"}</td>
-                      <td class="odd-cell ${wCls}">${fmtOdd(o.win, o.win_dir)}</td>
-                      <td class="mid-cell">${midVal}</td>
-                      <td class="odd-cell ${lCls}">${fmtOdd(o.lose, o.lose_dir)}</td>
+                      <td><button class="t-odd ${wCls}" data-no="${g.no}" data-side="win" data-lbl="${wL}" data-odd="${o.win || ""}" ${o.win ? "" : "disabled"}>${fmtOdd(o.win, o.win_dir)}</button></td>
+                      ${midCell}
+                      <td><button class="t-odd ${lCls}" data-no="${g.no}" data-side="lose" data-lbl="${lL}" data-odd="${o.lose || ""}" ${o.lose ? "" : "disabled"}>${fmtOdd(o.lose, o.lose_dir)}</button></td>
                       <td class="hist-cell">${g.history || "-"}</td>
                     </tr>
                   `;
@@ -482,41 +536,101 @@
             </table>
           </div>
         `;
-        return;
+      } else {
+        container.innerHTML = `<div class="list">` + filtered.map(g => {
+          const [wL, dL, lL] = sideLabels(g.bet_type);
+          const o = g.odds || {};
+          const isMidLine = g.bet_type === "total" || g.bet_type === "handicap";
+          const midBtn = isMidLine
+            ? `<button class="odd-btn" disabled><span class="lbl">${dL}</span><span class="val">${g.line || "-"}</span></button>`
+            : `<button class="odd-btn ${o.draw_dir || ""} ${isPicked(g.no, "draw") ? "picked" : ""}" data-no="${g.no}" data-side="draw" data-lbl="${dL}" data-odd="${o.draw || ""}" ${o.draw ? "" : "disabled"}><span class="lbl">${dL}</span><span class="val">${fmtOdd(o.draw, o.draw_dir)}</span></button>`;
+          return `
+            <article class="card">
+              <div class="card-top">
+                <div class="badges">
+                  <span class="no-badge">${g.no || "-"}</span>
+                  <span class="league-badge">${g.league || "-"}</span>
+                  <span class="${badgeClass(g.bet_type)}">${g.bet_label || "일반"}</span>
+                  ${g.single_ok ? `<span class="single-badge">한경기</span>` : ""}
+                  <span class="time">${g.time || ""}</span>
+                </div>
+              </div>
+              <div class="matchup">${g.matchup || "-"}</div>
+              <div class="odds-grid">
+                <button class="odd-btn ${o.win_dir || ""} ${isPicked(g.no, "win") ? "picked" : ""}" data-no="${g.no}" data-side="win" data-lbl="${wL}" data-odd="${o.win || ""}" ${o.win ? "" : "disabled"}><span class="lbl">${wL}</span><span class="val">${fmtOdd(o.win, o.win_dir)}</span></button>
+                ${midBtn}
+                <button class="odd-btn ${o.lose_dir || ""} ${isPicked(g.no, "lose") ? "picked" : ""}" data-no="${g.no}" data-side="lose" data-lbl="${lL}" data-odd="${o.lose || ""}" ${o.lose ? "" : "disabled"}><span class="lbl">${lL}</span><span class="val">${fmtOdd(o.lose, o.lose_dir)}</span></button>
+              </div>
+              ${g.history ? `<div class="history-line">${g.history}</div>` : ""}
+            </article>
+          `;
+        }).join("") + `</div>`;
       }
 
-      container.innerHTML = `<div class="list">` + filtered.map(g => {
-        const isNormal = g.bet_type === "normal";
-        const isTotal = g.bet_type === "total";
-        const isHandi = g.bet_type === "handicap";
-        const o = g.odds || {};
-        const winLabel = isTotal ? "언더" : g.bet_type === "sum" ? "홀" : "승";
-        const midLabel = isTotal ? "기준점" : isHandi ? "핸디" : "무";
-        const loseLabel = isTotal ? "오버" : g.bet_type === "sum" ? "짝" : "패";
-        const midOverride = (isTotal || isHandi) ? (g.line || "-") : undefined;
+      container.querySelectorAll("button[data-no]").forEach(btn => {
+        btn.onclick = () => togglePick(btn.dataset.no, btn.dataset.side, btn.dataset.lbl, btn.dataset.odd);
+      });
+    }
 
-        return `
-          <article class="card">
+    function renderHojae() {
+      const alerts = state.data?.alerts || [];
+      const aEl = document.getElementById("alertsList");
+      if (!alerts.length) {
+        aEl.innerHTML = `<div class="empty">아직 연동된 디코봇 알림이 없습니다. (alerts.json 생성 시 자동 표시)</div>`;
+      } else {
+        aEl.innerHTML = alerts.map(a => `
+          <article class="card ${a.level === "featured" ? "alert-featured" : ""}">
             <div class="card-top">
               <div class="badges">
-                <span class="no-badge">${g.no || "-"}</span>
-                <span class="league-badge">${g.league || "-"}</span>
-                <span class="type-badge ${isNormal ? "normal" : ""}">${g.bet_label || "일반"}</span>
-                ${g.single_ok ? `<span class="single-badge">한경기</span>` : ""}
-                <span class="time">${g.time || ""}</span>
+                <span class="no-badge">${a.level === "featured" ? "주목" : "알림"}</span>
+                <span class="time">${a.at || ""}</span>
               </div>
-              <span class="status">${g.status || "경기전"}</span>
             </div>
-            <div class="matchup">${g.matchup || "-"}</div>
-            <div class="odds-grid">
-              ${renderOddBox(winLabel, o.win, o.win_dir)}
-              ${renderOddBox(midLabel, o.draw, o.draw_dir, midOverride)}
-              ${renderOddBox(loseLabel, o.lose, o.lose_dir)}
-            </div>
-            ${g.history ? `<div class="history-line">${g.history}</div>` : ""}
+            <div class="matchup" style="font-size:14px;margin-bottom:6px;">${a.title || ""}</div>
+            <div style="font-size:13px;color:var(--muted);line-height:1.45;">${a.detail || ""}</div>
           </article>
-        `;
-      }).join("") + `</div>`;
+        `).join("");
+      }
+
+      const list = state.data?.hojae || [];
+      const el = document.getElementById("hojaeList");
+      if (!list.length) {
+        el.innerHTML = `<div class="empty">아직 불러온 호재 TOP 5 데이터가 없습니다.</div>`;
+      } else {
+        el.innerHTML = list.map((h, i) => `
+          <article class="card hojae">
+            <div class="card-top">
+              <div class="badges">
+                <span class="no-badge">TOP ${i + 1}</span>
+                <span class="league-badge">${h.league || "-"}</span>
+                <span class="time">${h.time || ""}</span>
+              </div>
+              <span class="type-badge">피나클 ${Number(h.pinn_odd || 0).toFixed(2)} · 승률 ${h.prob || 0}%</span>
+            </div>
+            <div class="matchup">${h.matchup || "-"}</div>
+            <div class="history-line" style="background:#F3F4F6;color:#111827;">${h.side || ""} · ${h.note || ""}</div>
+          </article>
+        `).join("");
+      }
+
+      const inj = state.data?.injuries || [];
+      const iEl = document.getElementById("injuriesList");
+      if (!inj.length) {
+        iEl.innerHTML = `<div class="empty">아직 연동된 결장자 정보가 없습니다. (injuries.json 생성 시 자동 표시)</div>`;
+      } else {
+        iEl.innerHTML = inj.map(x => `
+          <article class="card alert-featured">
+            <div class="card-top">
+              <div class="badges">
+                <span class="league-badge">${x.league || "-"}</span>
+                <span class="type-badge">${x.status || "결장"}</span>
+              </div>
+            </div>
+            <div class="matchup" style="font-size:14px;margin-bottom:4px;">${x.team || ""} · ${x.player || ""}</div>
+            <div style="font-size:12px;color:var(--muted);">${x.note || ""}</div>
+          </article>
+        `).join("");
+      }
     }
 
     function renderChanges() {
@@ -529,15 +643,27 @@
       }
       el.innerHTML = changes.map(c => `
         <article class="change-item">
-          <div class="change-top">
+          <div class="badges" style="margin-bottom:4px;">
             <span class="no-badge">${c.no}</span>
             <span class="league-badge">${c.league}</span>
             <span class="time">${c.at || ""}</span>
           </div>
           <div style="font-size:14px;font-weight:700;margin-bottom:4px;">${c.matchup}</div>
-          <div class="change-diff">${c.diff}</div>
+          <div style="font-size:13px;font-weight:700;color:var(--red);">${c.diff}</div>
         </article>
       `).join("");
+    }
+
+    function renderSlip() {
+      const bar = document.getElementById("slipBar");
+      if (!state.slip.length) { bar.style.display = "none"; return; }
+      bar.style.display = "block";
+      const totalOdd = state.slip.reduce((acc, p) => acc * p.odd, 1);
+      const stake = Number(document.getElementById("stakeInput").value || 0);
+      const payout = Math.round(totalOdd * stake);
+      document.getElementById("slipText").textContent = state.slip.map(p => p.text).join(" ");
+      document.getElementById("slipMeta").textContent =
+        `${state.slip.length}폴더 · 총 배당 ${totalOdd.toFixed(2)}배 · 예상 당첨금 ${payout.toLocaleString("ko-KR")}원`;
     }
 
     function render() {
@@ -546,26 +672,42 @@
       document.getElementById("updatedAt").textContent = state.data.updated_at || "-";
       document.getElementById("totalCount").textContent = `${state.data.total || 0}경기`;
       document.getElementById("gamesView").style.display = state.tab === "games" ? "" : "none";
+      document.getElementById("hojaeView").style.display = state.tab === "hojae" ? "" : "none";
       document.getElementById("changesView").style.display = state.tab === "changes" ? "" : "none";
       document.getElementById("tabGames").classList.toggle("active", state.tab === "games");
+      document.getElementById("tabHojae").classList.toggle("active", state.tab === "hojae");
       document.getElementById("tabChanges").classList.toggle("active", state.tab === "changes");
-      document.getElementById("preOnlyBtn").classList.toggle("active", state.preOnly);
       const vb = document.getElementById("viewModeBtn");
       vb.classList.toggle("active", state.viewMode === "table");
-      vb.textContent = state.viewMode === "table" ? "모바일 카드 보기" : "PC 표 보기";
+      vb.textContent = state.viewMode === "table" ? "카드 보기" : "PC 표 보기";
       renderChips();
       renderGames();
+      renderHojae();
       renderChanges();
+      renderSlip();
     }
 
     document.getElementById("tabGames").onclick = () => { state.tab = "games"; render(); };
+    document.getElementById("tabHojae").onclick = () => { state.tab = "hojae"; render(); };
     document.getElementById("tabChanges").onclick = () => { state.tab = "changes"; render(); };
-    document.getElementById("preOnlyBtn").onclick = () => { state.preOnly = !state.preOnly; render(); };
     document.getElementById("viewModeBtn").onclick = () => {
       state.viewMode = state.viewMode === "table" ? "card" : "table";
       render();
     };
     document.getElementById("searchInput").oninput = (e) => { state.query = e.target.value; renderGames(); };
+    document.getElementById("stakeInput").oninput = renderSlip;
+    document.getElementById("clearSlipBtn").onclick = () => { state.slip = []; renderGames(); renderSlip(); };
+    document.getElementById("copySlipBtn").onclick = async () => {
+      const txt = state.slip.map(p => p.text).join(" ");
+      try {
+        await navigator.clipboard.writeText(txt);
+        const btn = document.getElementById("copySlipBtn");
+        btn.textContent = "복사됨!";
+        setTimeout(() => btn.textContent = "한 줄 복사", 1200);
+      } catch (e) {
+        prompt("아래 조합을 복사해 주세요:", txt);
+      }
+    };
 
     async function load() {
       try {
