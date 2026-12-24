@@ -27,7 +27,7 @@
       -webkit-font-smoothing: antialiased;
     }
     .wrap {
-      max-width: 960px;
+      max-width: 1280px;
       margin: 0 auto;
       padding: 16px 14px 48px;
     }
@@ -35,7 +35,7 @@
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 16px;
-      padding: 16px 18px;
+      padding: 16px 20px;
       margin-bottom: 12px;
       display: flex;
       flex-wrap: wrap;
@@ -43,11 +43,7 @@
       justify-content: space-between;
       gap: 10px;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .brand { display: flex; align-items: center; gap: 10px; }
     .logo {
       background: var(--black);
       color: #fff;
@@ -57,32 +53,11 @@
       padding: 6px 10px;
       border-radius: 8px;
     }
-    .title h1 {
-      margin: 0;
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-    .title p {
-      margin: 2px 0 0;
-      font-size: 12px;
-      color: var(--muted);
-    }
-    .meta {
-      text-align: right;
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-    .meta strong {
-      color: var(--ink);
-      font-weight: 700;
-    }
-    .tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
+    .title h1 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+    .title p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .meta { text-align: right; font-size: 12px; color: var(--muted); line-height: 1.5; }
+    .meta strong { color: var(--ink); font-weight: 700; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 12px; }
     .tab-btn {
       flex: 1;
       background: var(--card);
@@ -94,25 +69,18 @@
       color: var(--muted);
       cursor: pointer;
     }
-    .tab-btn.active {
-      background: var(--black);
-      border-color: var(--black);
-      color: #fff;
-    }
+    .tab-btn.active { background: var(--black); border-color: var(--black); color: #fff; }
     .panel {
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: 14px;
-      padding: 12px;
+      padding: 12px 14px;
       margin-bottom: 12px;
     }
-    .search-row {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
+    .search-row { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
     .search-row input {
       flex: 1;
+      min-width: 180px;
       border: 1px solid var(--line);
       border-radius: 10px;
       padding: 9px 12px;
@@ -121,15 +89,13 @@
       background: #fff;
       color: var(--ink);
     }
-    .search-row input:focus {
-      border-color: var(--blue);
-    }
+    .search-row input:focus { border-color: var(--blue); }
     .toggle-btn {
       border: 1px solid var(--line);
       background: #fff;
       color: var(--ink);
       border-radius: 10px;
-      padding: 0 12px;
+      padding: 8px 12px;
       font-size: 13px;
       font-weight: 700;
       cursor: pointer;
@@ -140,11 +106,12 @@
       border-color: var(--blue);
       color: var(--blue);
     }
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
+    .toggle-btn.dark.active {
+      background: var(--black);
+      border-color: var(--black);
+      color: #fff;
     }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
     .chip {
       border: 1px solid var(--line);
       background: var(--soft);
@@ -155,21 +122,9 @@
       font-weight: 600;
       cursor: pointer;
     }
-    .chip.active {
-      background: var(--black);
-      border-color: var(--black);
-      color: #fff;
-    }
-    .chip.league.active {
-      background: var(--blue);
-      border-color: var(--blue);
-      color: #fff;
-    }
-    .divider {
-      height: 1px;
-      background: var(--line);
-      margin: 8px 0;
-    }
+    .chip.active { background: var(--black); border-color: var(--black); color: #fff; }
+    .chip.league.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .divider { height: 1px; background: var(--line); margin: 8px 0; }
     .count-bar {
       display: flex;
       justify-content: space-between;
@@ -178,19 +133,13 @@
       color: var(--muted);
       margin: 0 4px 8px;
     }
-    .list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .list { display: flex; flex-direction: column; gap: 8px; }
     .card {
       background: var(--card);
       border: 1px solid var(--line);
+      border-left: 4px solid var(--blue);
       border-radius: 14px;
       padding: 12px 14px;
-    }
-    .card.pre {
-      border-left: 4px solid var(--blue);
     }
     .card-top {
       display: flex;
@@ -200,12 +149,7 @@
       margin-bottom: 8px;
       flex-wrap: wrap;
     }
-    .badges {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
+    .badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .no-badge {
       background: var(--black);
       color: #fff;
@@ -214,6 +158,7 @@
       padding: 2px 7px;
       border-radius: 6px;
       font-variant-numeric: tabular-nums;
+      display: inline-block;
     }
     .league-badge {
       background: var(--soft);
@@ -222,6 +167,7 @@
       font-weight: 700;
       padding: 2px 7px;
       border-radius: 6px;
+      display: inline-block;
     }
     .type-badge {
       background: var(--red-bg);
@@ -230,11 +176,9 @@
       font-weight: 700;
       padding: 2px 7px;
       border-radius: 6px;
+      display: inline-block;
     }
-    .type-badge.normal {
-      background: var(--soft);
-      color: var(--muted);
-    }
+    .type-badge.normal { background: var(--soft); color: var(--muted); }
     .single-badge {
       background: var(--black);
       color: #fff;
@@ -242,21 +186,14 @@
       font-weight: 700;
       padding: 2px 6px;
       border-radius: 6px;
+      display: inline-block;
     }
-    .time {
-      font-size: 12px;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-    }
+    .time { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
     .status {
       font-size: 11px;
       font-weight: 700;
       padding: 2px 8px;
       border-radius: 999px;
-      background: var(--soft);
-      color: var(--muted);
-    }
-    .status.pre {
       background: var(--blue-bg);
       color: var(--blue);
     }
@@ -265,17 +202,8 @@
       font-weight: 800;
       color: var(--ink);
       margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
     }
-    .odds-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 6px;
-    }
+    .odds-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
     .odd-box {
       border: 1px solid var(--line);
       background: #FAFBFC;
@@ -283,32 +211,12 @@
       padding: 7px 6px;
       text-align: center;
     }
-    .odd-box .lbl {
-      display: block;
-      font-size: 10px;
-      color: var(--muted);
-      margin-bottom: 2px;
-    }
-    .odd-box .val {
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--ink);
-      font-variant-numeric: tabular-nums;
-    }
-    .odd-box.up {
-      background: var(--red-bg);
-      border-color: #F5C6C6;
-    }
-    .odd-box.up .val {
-      color: var(--red);
-    }
-    .odd-box.down {
-      background: var(--blue-bg);
-      border-color: #C7E0F4;
-    }
-    .odd-box.down .val {
-      color: var(--blue);
-    }
+    .odd-box .lbl { display: block; font-size: 10px; color: var(--muted); margin-bottom: 2px; }
+    .odd-box .val { font-size: 14px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .odd-box.up { background: var(--red-bg); border-color: #F5C6C6; }
+    .odd-box.up .val { color: var(--red); }
+    .odd-box.down { background: var(--blue-bg); border-color: #C7E0F4; }
+    .odd-box.down .val { color: var(--blue); }
     .history-line {
       margin-top: 8px;
       padding: 6px 9px;
@@ -319,6 +227,43 @@
       font-weight: 600;
       line-height: 1.45;
     }
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 820px;
+      font-size: 13px;
+    }
+    thead th {
+      background: var(--black);
+      color: #fff;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 10px 8px;
+      text-align: center;
+      white-space: nowrap;
+      position: sticky;
+      top: 0;
+    }
+    tbody td {
+      border-bottom: 1px solid var(--line);
+      padding: 9px 8px;
+      text-align: center;
+      vertical-align: middle;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: #F9FAFB; }
+    td.match-cell { text-align: left; font-weight: 700; white-space: nowrap; }
+    td.odd-cell { font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.odd-cell.up { color: var(--red); background: var(--red-bg); }
+    td.odd-cell.down { color: var(--blue); background: var(--blue-bg); }
+    td.mid-cell { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; background: #FAFBFC; }
+    td.hist-cell { text-align: left; font-size: 11px; color: var(--red); font-weight: 600; max-width: 240px; }
     .change-item {
       background: var(--card);
       border: 1px solid var(--line);
@@ -326,19 +271,8 @@
       border-radius: 12px;
       padding: 11px 14px;
     }
-    .change-top {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 4px;
-      flex-wrap: wrap;
-    }
-    .change-diff {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--red);
-      line-height: 1.45;
-    }
+    .change-top { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; flex-wrap: wrap; }
+    .change-diff { font-size: 13px; font-weight: 700; color: var(--red); line-height: 1.45; }
     .empty {
       background: var(--card);
       border: 1px dashed var(--line);
@@ -348,249 +282,4 @@
       color: var(--muted);
       font-size: 14px;
     }
-    @media (max-width: 520px) {
-      header { flex-direction: column; align-items: flex-start; }
-      .meta { text-align: left; }
-    }
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <div class="brand">
-        <div class="logo">MATCHPICK</div>
-        <div class="title">
-          <h1>매치픽 프로토 배당판</h1>
-          <p id="roundText">회차 불러오는 중...</p>
-        </div>
-      </div>
-      <div class="meta">
-        <div>업데이트: <strong id="updatedAt">-</strong></div>
-        <div>경기전: <strong id="totalCount">-</strong></div>
-      </div>
-    </header>
-
-    <div class="tabs">
-      <button class="tab-btn active" id="tabGames">경기전 배당표</button>
-      <button class="tab-btn" id="tabChanges">배당·기준점 변동 <span id="changeBadge"></span></button>
-    </div>
-
-    <div id="gamesView">
-      <div class="panel">
-        <div class="search-row">
-          <input id="searchInput" type="search" placeholder="경기번호(0125), 팀명, 리그 검색" />
-          <button class="toggle-btn active" id="preOnlyBtn">경기전만</button>
-        </div>
-        <div class="chips" id="sportChips"></div>
-        <div class="divider"></div>
-        <div class="chips" id="leagueChips"></div>
-        <div class="divider"></div>
-        <div class="chips" id="typeChips"></div>
-      </div>
-
-      <div class="count-bar">
-        <span id="filteredCount">0경기 표시 중</span>
-        <span>↑ 상승 · ↓ 하락</span>
-      </div>
-      <div class="list" id="gamesList"></div>
-    </div>
-
-    <div id="changesView" style="display:none;">
-      <div class="list" id="changesList"></div>
-    </div>
-  </div>
-
-  <script>
-    const state = {
-      data: null,
-      tab: "games",
-      sport: "all",
-      league: "all",
-      type: "all",
-      preOnly: true,
-      query: ""
-    };
-
-    const SPORT_LABELS = {
-      all: "전체 종목",
-      basketball: "농구",
-      volleyball: "배구",
-      soccer: "축구",
-      baseball: "야구"
-    };
-
-    const TYPE_LABELS = {
-      all: "전체 유형",
-      normal: "일반",
-      handicap: "핸디캡",
-      total: "언오버",
-      sum: "SUM"
-    };
-
-    function fmtOdd(val, dir) {
-      if (val === null || val === undefined) return "-";
-      const arrow = dir === "up" ? " ↑" : dir === "down" ? " ↓" : "";
-      return Number(val).toFixed(2) + arrow;
-    }
-
-    function renderOddBox(label, val, dir, rawText) {
-      const cls = dir === "up" ? "up" : dir === "down" ? "down" : "";
-      const display = rawText !== undefined ? rawText : fmtOdd(val, dir);
-      return `
-        <div class="odd-box ${cls}">
-          <span class="lbl">${label}</span>
-          <span class="val">${display}</span>
-        </div>
-      `;
-    }
-
-    function renderChips() {
-      const sportEl = document.getElementById("sportChips");
-      sportEl.innerHTML = Object.entries(SPORT_LABELS).map(([k, lbl]) => `
-        <button class="chip ${state.sport === k ? "active" : ""}" data-sport="${k}">${lbl}</button>
-      `).join("");
-      sportEl.querySelectorAll("button").forEach(b => {
-        b.onclick = () => { state.sport = b.dataset.sport; state.league = "all"; render(); };
-      });
-
-      const leagueEl = document.getElementById("leagueChips");
-      const leagues = state.data?.leagues || {};
-      leagueEl.innerHTML = [
-        `<button class="chip league ${state.league === "all" ? "active" : ""}" data-league="all">전체 리그</button>`,
-        ...Object.entries(leagues).map(([lg, cnt]) =>
-          `<button class="chip league ${state.league === lg ? "active" : ""}" data-league="${lg}">${lg} (${cnt})</button>`
-        )
-      ].join("");
-      leagueEl.querySelectorAll("button").forEach(b => {
-        b.onclick = () => { state.league = b.dataset.league; render(); };
-      });
-
-      const typeEl = document.getElementById("typeChips");
-      const typeCounts = state.data?.types || {};
-      typeEl.innerHTML = Object.entries(TYPE_LABELS).map(([k, lbl]) => {
-        const cnt = k === "all" ? "" : (typeCounts[k] ? ` (${typeCounts[k]})` : "");
-        return `<button class="chip ${state.type === k ? "active" : ""}" data-type="${k}">${lbl}${cnt}</button>`;
-      }).join("");
-      typeEl.querySelectorAll("button").forEach(b => {
-        b.onclick = () => { state.type = b.dataset.type; render(); };
-      });
-    }
-
-    function renderGames() {
-      const games = state.data?.games || [];
-      const q = state.query.trim().toLowerCase();
-
-      const filtered = games.filter(g => {
-        if (state.preOnly && !(g.status || "").includes("경기전")) return false;
-        if (state.sport !== "all" && g.sport !== state.sport) return false;
-        if (state.league !== "all" && g.league !== state.league) return false;
-        if (state.type !== "all" && g.bet_type !== state.type) return false;
-        if (q) {
-          const hay = `${g.no} ${g.league} ${g.matchup} ${g.bet_label} ${g.line}`.toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
-      });
-
-      document.getElementById("filteredCount").textContent = `${filtered.length}경기 표시 중`;
-
-      const listEl = document.getElementById("gamesList");
-      if (!filtered.length) {
-        listEl.innerHTML = `<div class="empty">조건에 맞는 경기가 없습니다.</div>`;
-        return;
-      }
-
-      listEl.innerHTML = filtered.map(g => {
-        const isPre = (g.status || "").includes("경기전");
-        const isNormal = g.bet_type === "normal";
-        const isTotal = g.bet_type === "total";
-        const isHandi = g.bet_type === "handicap";
-        const o = g.odds || {};
-
-        const winLabel = isTotal ? "언더" : g.bet_type === "sum" ? "홀" : "승";
-        const midLabel = isTotal ? "기준점" : isHandi ? "핸디" : "무";
-        const loseLabel = isTotal ? "오버" : g.bet_type === "sum" ? "짝" : "패";
-        const midOverride = (isTotal || isHandi) ? (g.line || "-") : undefined;
-
-        return `
-          <article class="card ${isPre ? "pre" : ""}">
-            <div class="card-top">
-              <div class="badges">
-                <span class="no-badge">${g.no || "-"}</span>
-                <span class="league-badge">${g.league || "-"}</span>
-                <span class="type-badge ${isNormal ? "normal" : ""}">${g.bet_label || "일반"}</span>
-                ${g.single_ok ? `<span class="single-badge">한경기</span>` : ""}
-                <span class="time">${g.time || ""}</span>
-              </div>
-              <span class="status ${isPre ? "pre" : ""}">${g.status || "경기전"}</span>
-            </div>
-            <div class="matchup">
-              <span>${g.matchup || "-"}</span>
-            </div>
-            <div class="odds-grid">
-              ${renderOddBox(winLabel, o.win, o.win_dir)}
-              ${renderOddBox(midLabel, o.draw, o.draw_dir, midOverride)}
-              ${renderOddBox(loseLabel, o.lose, o.lose_dir)}
-            </div>
-            ${g.history ? `<div class="history-line">${g.history}</div>` : ""}
-          </article>
-        `;
-      }).join("");
-    }
-
-    function renderChanges() {
-      const changes = state.data?.changes || [];
-      document.getElementById("changeBadge").textContent = changes.length ? `(${changes.length})` : "";
-      const el = document.getElementById("changesList");
-      if (!changes.length) {
-        el.innerHTML = `<div class="empty">아직 기록된 배당·기준점 변동이 없습니다.</div>`;
-        return;
-      }
-      el.innerHTML = changes.map(c => `
-        <article class="change-item">
-          <div class="change-top">
-            <span class="no-badge">${c.no}</span>
-            <span class="league-badge">${c.league}</span>
-            <span class="time">${c.at || ""}</span>
-          </div>
-          <div style="font-size:14px;font-weight:700;margin-bottom:4px;">${c.matchup}</div>
-          <div class="change-diff">${c.diff}</div>
-        </article>
-      `).join("");
-    }
-
-    function render() {
-      if (!state.data) return;
-      document.getElementById("roundText").textContent = state.data.round || "프로토 승부식";
-      document.getElementById("updatedAt").textContent = state.data.updated_at || "-";
-      document.getElementById("totalCount").textContent = `${state.data.total || 0}경기`;
-      document.getElementById("gamesView").style.display = state.tab === "games" ? "" : "none";
-      document.getElementById("changesView").style.display = state.tab === "changes" ? "" : "none";
-      document.getElementById("tabGames").classList.toggle("active", state.tab === "games");
-      document.getElementById("tabChanges").classList.toggle("active", state.tab === "changes");
-      document.getElementById("preOnlyBtn").classList.toggle("active", state.preOnly);
-      renderChips();
-      renderGames();
-      renderChanges();
-    }
-
-    document.getElementById("tabGames").onclick = () => { state.tab = "games"; render(); };
-    document.getElementById("tabChanges").onclick = () => { state.tab = "changes"; render(); };
-    document.getElementById("preOnlyBtn").onclick = () => { state.preOnly = !state.preOnly; render(); };
-    document.getElementById("searchInput").oninput = (e) => { state.query = e.target.value; renderGames(); };
-
-    async function load() {
-      try {
-        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
-        if (!res.ok) throw new Error("data.json 로드 실패");
-        state.data = await res.json();
-        render();
-      } catch (err) {
-        document.getElementById("gamesList").innerHTML = `<div class="empty">데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</div>`;
-      }
-    }
-
-    load();
-  </script>
-</body>
-</html>
+    @media (max-width:
