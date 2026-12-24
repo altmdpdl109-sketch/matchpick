@@ -1,0 +1,254 @@
+{
+  "updated_at_kst": "2026.12.24 14:18",
+  "top5": [
+    {
+      "id": "869555c0d043b4f1e82dd6bba2a02ee4",
+      "matchup": "골든스테이트 vs LA클리퍼스",
+      "league": "NBA",
+      "time_kst": "12/24 12:41",
+      "grade": "A",
+      "pick": "LA클리퍼스 승",
+      "reason": "결장 격차·피나클 정배 일치"
+    },
+    {
+      "id": "dfd908bad3a3bfcae9e08bf128273b18",
+      "matchup": "필라델피아 vs LA레이커스",
+      "league": "NBA",
+      "time_kst": "12/26 07:00",
+      "grade": "A",
+      "pick": "LA레이커스 승",
+      "reason": "결장 격차·피나클 정배 일치"
+    },
+    {
+      "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "matchup": "오클라호마 vs 미네소타",
+      "league": "NBA",
+      "time_kst": "12/26 10:00",
+      "grade": "A",
+      "pick": "미네소타 승",
+      "reason": "결장 격차·피나클 정배 일치"
+    },
+    {
+      "id": "85a2379bc49135f2759709e55af0c4c6",
+      "matchup": "덴버 vs 골든스테이트",
+      "league": "NBA",
+      "time_kst": "12/26 12:30",
+      "grade": "A",
+      "pick": "덴버 승",
+      "reason": "결장 격차·피나클 정배 일치"
+    },
+    {
+      "id": "7ad4333a30fe80a84de777d5dd36bf15",
+      "matchup": "댈러스 vs 새크라멘토",
+      "league": "NBA",
+      "time_kst": "12/24 12:11",
+      "grade": "B",
+      "pick": "댈러스 승",
+      "reason": "피나클 주요 매치업 기준선 체크"
+    }
+  ],
+  "games": [
+    {
+      "id": "869555c0d043b4f1e82dd6bba2a02ee4",
+      "game_no": "E4",
+      "league": "NBA",
+      "time_kst": "12/24 12:41",
+      "away": "골든스테이트",
+      "home": "LA클리퍼스",
+      "spread": "LA클리퍼스 -4.0",
+      "prev_spread": null,
+      "total": 207.0,
+      "prev_total": null,
+      "fav_odds": 1.53,
+      "prev_odds": null,
+      "cutoff": 1.54,
+      "fair_88": 1.42,
+      "featured": true,
+      "pick_text": "LA클리퍼스 승",
+      "injuries_home": [],
+      "injuries_away": [
+        "D. Melton",
+        "M. Moody",
+        "J. III"
+      ]
+    },
+    {
+      "id": "dfd908bad3a3bfcae9e08bf128273b18",
+      "game_no": "18",
+      "league": "NBA",
+      "time_kst": "12/26 07:00",
+      "away": "필라델피아",
+      "home": "LA레이커스",
+      "spread": "LA레이커스 -3.5",
+      "prev_spread": null,
+      "total": null,
+      "prev_total": null,
+      "fav_odds": 1.6,
+      "prev_odds": null,
+      "cutoff": 1.58,
+      "fair_88": 1.47,
+      "featured": true,
+      "pick_text": "LA레이커스 승",
+      "injuries_home": [],
+      "injuries_away": [
+        "L. James",
+        "J. Embiid",
+        "A. Hukporti"
+      ]
+    },
+    {
+      "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "game_no": "5D",
+      "league": "NBA",
+      "time_kst": "12/26 10:00",
+      "away": "오클라호마",
+      "home": "미네소타",
+      "spread": "미네소타 -4.5",
+      "prev_spread": null,
+      "total": 225.5,
+      "prev_total": null,
+      "fav_odds": 1.58,
+      "prev_odds": null,
+      "cutoff": 1.55,
+      "fair_88": 1.43,
+      "featured": true,
+      "pick_text": "미네소타 승",
+      "injuries_home": [
+        "T. Jr.",
+        "A. Edwards",
+        "D. DiVincenzo"
+      ],
+      "injuries_away": [
+        "J. Williams",
+        "A. Caruso",
+        "A. Mitchell"
+      ]
+    },
+    {
+      "id": "85a2379bc49135f2759709e55af0c4c6",
+      "game_no": "C6",
+      "league": "NBA",
+      "time_kst": "12/26 12:30",
+      "away": "덴버",
+      "home": "골든스테이트",
+      "spread": "골든스테이트 +1.5",
+      "prev_spread": null,
+      "total": null,
+      "prev_total": null,
+      "fav_odds": 1.77,
+      "prev_odds": null,
+      "cutoff": 1.75,
+      "fair_88": 1.62,
+      "featured": true,
+      "pick_text": "덴버 승",
+      "injuries_home": [
+        "D. Melton",
+        "M. Moody",
+        "J. III"
+      ],
+      "injuries_away": [
+        "T. Brazile"
+      ]
+    },
+    {
+      "id": "7ad4333a30fe80a84de777d5dd36bf15",
+      "game_no": "15",
+      "league": "NBA",
+      "time_kst": "12/24 12:11",
+      "away": "댈러스",
+      "home": "새크라멘토",
+      "spread": "새크라멘토 +4.5",
+      "prev_spread": null,
+      "total": 233.5,
+      "prev_total": null,
+      "fav_odds": 1.4,
+      "prev_odds": null,
+      "cutoff": 1.38,
+      "fair_88": 1.28,
+      "featured": false,
+      "pick_text": "댈러스 승",
+      "injuries_home": [
+        "K. Murray",
+        "L. Black",
+        "B. Simmons"
+      ],
+      "injuries_away": [
+        "T. Biberovic",
+        "N. Marshall",
+        "T. Lawal"
+      ]
+    },
+    {
+      "id": "1331ce0cfba4f97459eee111124cdf66",
+      "game_no": "66",
+      "league": "NBA",
+      "time_kst": "12/24 12:13",
+      "away": "덴버",
+      "home": "LA레이커스",
+      "spread": "LA레이커스 +25.5",
+      "prev_spread": null,
+      "total": 244.0,
+      "prev_total": null,
+      "fav_odds": null,
+      "prev_odds": null,
+      "cutoff": null,
+      "fair_88": null,
+      "featured": false,
+      "pick_text": "LA레이커스 승",
+      "injuries_home": [],
+      "injuries_away": [
+        "T. Brazile"
+      ]
+    },
+    {
+      "id": "a6555e8b7252dfb32f1817fc8c59ad83",
+      "game_no": "83",
+      "league": "NBA",
+      "time_kst": "12/26 02:00",
+      "away": "샌안토니오",
+      "home": "뉴욕",
+      "spread": "뉴욕 +3.5",
+      "prev_spread": null,
+      "total": 214.5,
+      "prev_total": null,
+      "fav_odds": 1.58,
+      "prev_odds": null,
+      "cutoff": 1.55,
+      "fair_88": 1.44,
+      "featured": false,
+      "pick_text": "샌안토니오 승",
+      "injuries_home": [
+        "M. McBride",
+        "L. Shamet",
+        "M. Diawara"
+      ],
+      "injuries_away": [
+        "J. Quaintance",
+        "D. Fox",
+        "K. Johnson"
+      ]
+    },
+    {
+      "id": "d60e7fc0690e4dff121a086395e24de4",
+      "game_no": "E4",
+      "league": "NBA",
+      "time_kst": "12/26 04:30",
+      "away": "마이애미",
+      "home": "보스턴",
+      "spread": "보스턴 -6.5",
+      "prev_spread": null,
+      "total": 227.5,
+      "prev_total": null,
+      "fav_odds": 1.44,
+      "prev_odds": null,
+      "cutoff": 1.42,
+      "fair_88": 1.31,
+      "featured": false,
+      "pick_text": "보스턴 승",
+      "injuries_home": [
+        "A. Williams"
+      ],
+      "injuries_away": []
+    }
+  ]
+}
