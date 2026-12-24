@@ -235,6 +235,14 @@
       background: var(--soft);
       color: var(--muted);
     }
+    .single-badge {
+      background: var(--black);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
     .time {
       font-size: 12px;
       color: var(--muted);
@@ -252,10 +260,6 @@
       background: var(--blue-bg);
       color: var(--blue);
     }
-    .status.hit {
-      background: var(--red-bg);
-      color: var(--red);
-    }
     .matchup {
       font-size: 15px;
       font-weight: 800;
@@ -266,12 +270,6 @@
       justify-content: space-between;
       gap: 8px;
       flex-wrap: wrap;
-    }
-    .score {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
     }
     .odds-grid {
       display: grid;
@@ -311,6 +309,16 @@
     .odd-box.down .val {
       color: var(--blue);
     }
+    .history-line {
+      margin-top: 8px;
+      padding: 6px 9px;
+      border-radius: 8px;
+      background: var(--red-bg);
+      color: var(--red);
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
     .change-item {
       background: var(--card);
       border: 1px solid var(--line);
@@ -326,9 +334,10 @@
       flex-wrap: wrap;
     }
     .change-diff {
-      font-size: 14px;
-      font-weight: 800;
+      font-size: 13px;
+      font-weight: 700;
       color: var(--red);
+      line-height: 1.45;
     }
     .empty {
       background: var(--card);
@@ -357,12 +366,12 @@
       </div>
       <div class="meta">
         <div>업데이트: <strong id="updatedAt">-</strong></div>
-        <div>전체 경기: <strong id="totalCount">-</strong></div>
+        <div>경기전: <strong id="totalCount">-</strong></div>
       </div>
     </header>
 
     <div class="tabs">
-      <button class="tab-btn active" id="tabGames">전체 경기표</button>
+      <button class="tab-btn active" id="tabGames">경기전 배당표</button>
       <button class="tab-btn" id="tabChanges">배당·기준점 변동 <span id="changeBadge"></span></button>
     </div>
 
@@ -370,7 +379,7 @@
       <div class="panel">
         <div class="search-row">
           <input id="searchInput" type="search" placeholder="경기번호(0125), 팀명, 리그 검색" />
-          <button class="toggle-btn" id="preOnlyBtn">경기전만</button>
+          <button class="toggle-btn active" id="preOnlyBtn">경기전만</button>
         </div>
         <div class="chips" id="sportChips"></div>
         <div class="divider"></div>
@@ -381,7 +390,7 @@
 
       <div class="count-bar">
         <span id="filteredCount">0경기 표시 중</span>
-        <span>▲ 배당 상승 · ▼ 배당 하락</span>
+        <span>↑ 상승 · ↓ 하락</span>
       </div>
       <div class="list" id="gamesList"></div>
     </div>
@@ -398,7 +407,7 @@
       sport: "all",
       league: "all",
       type: "all",
-      preOnly: false,
+      preOnly: true,
       query: ""
     };
 
@@ -424,12 +433,13 @@
       return Number(val).toFixed(2) + arrow;
     }
 
-    function renderOddBox(label, val, dir) {
+    function renderOddBox(label, val, dir, rawText) {
       const cls = dir === "up" ? "up" : dir === "down" ? "down" : "";
+      const display = rawText !== undefined ? rawText : fmtOdd(val, dir);
       return `
         <div class="odd-box ${cls}">
           <span class="lbl">${label}</span>
-          <span class="val">${fmtOdd(val, dir)}</span>
+          <span class="val">${display}</span>
         </div>
       `;
     }
@@ -445,10 +455,9 @@
 
       const leagueEl = document.getElementById("leagueChips");
       const leagues = state.data?.leagues || {};
-      const entries = Object.entries(leagues);
       leagueEl.innerHTML = [
         `<button class="chip league ${state.league === "all" ? "active" : ""}" data-league="all">전체 리그</button>`,
-        ...entries.map(([lg, cnt]) =>
+        ...Object.entries(leagues).map(([lg, cnt]) =>
           `<button class="chip league ${state.league === lg ? "active" : ""}" data-league="${lg}">${lg} (${cnt})</button>`
         )
       ].join("");
@@ -457,9 +466,11 @@
       });
 
       const typeEl = document.getElementById("typeChips");
-      typeEl.innerHTML = Object.entries(TYPE_LABELS).map(([k, lbl]) => `
-        <button class="chip ${state.type === k ? "active" : ""}" data-type="${k}">${lbl}</button>
-      `).join("");
+      const typeCounts = state.data?.types || {};
+      typeEl.innerHTML = Object.entries(TYPE_LABELS).map(([k, lbl]) => {
+        const cnt = k === "all" ? "" : (typeCounts[k] ? ` (${typeCounts[k]})` : "");
+        return `<button class="chip ${state.type === k ? "active" : ""}" data-type="${k}">${lbl}${cnt}</button>`;
+      }).join("");
       typeEl.querySelectorAll("button").forEach(b => {
         b.onclick = () => { state.type = b.dataset.type; render(); };
       });
@@ -492,30 +503,36 @@
       listEl.innerHTML = filtered.map(g => {
         const isPre = (g.status || "").includes("경기전");
         const isNormal = g.bet_type === "normal";
+        const isTotal = g.bet_type === "total";
+        const isHandi = g.bet_type === "handicap";
         const o = g.odds || {};
-        const drawLabel = g.bet_type === "total" ? "기준" : "무";
-        const winLabel = g.bet_type === "total" ? "언더" : g.bet_type === "sum" ? "홀" : "승";
-        const loseLabel = g.bet_type === "total" ? "오버" : g.bet_type === "sum" ? "짝" : "패";
+
+        const winLabel = isTotal ? "언더" : g.bet_type === "sum" ? "홀" : "승";
+        const midLabel = isTotal ? "기준점" : isHandi ? "핸디" : "무";
+        const loseLabel = isTotal ? "오버" : g.bet_type === "sum" ? "짝" : "패";
+        const midOverride = (isTotal || isHandi) ? (g.line || "-") : undefined;
+
         return `
           <article class="card ${isPre ? "pre" : ""}">
             <div class="card-top">
               <div class="badges">
                 <span class="no-badge">${g.no || "-"}</span>
                 <span class="league-badge">${g.league || "-"}</span>
-                <span class="type-badge ${isNormal ? "normal" : ""}">${g.bet_label || "일반"}${g.line && !g.bet_label.includes(g.line) ? " " + g.line : ""}</span>
+                <span class="type-badge ${isNormal ? "normal" : ""}">${g.bet_label || "일반"}</span>
+                ${g.single_ok ? `<span class="single-badge">한경기</span>` : ""}
                 <span class="time">${g.time || ""}</span>
               </div>
               <span class="status ${isPre ? "pre" : ""}">${g.status || "경기전"}</span>
             </div>
             <div class="matchup">
               <span>${g.matchup || "-"}</span>
-              ${g.score ? `<span class="score">${g.score}</span>` : ""}
             </div>
             <div class="odds-grid">
               ${renderOddBox(winLabel, o.win, o.win_dir)}
-              ${renderOddBox(drawLabel, o.draw, o.draw_dir)}
+              ${renderOddBox(midLabel, o.draw, o.draw_dir, midOverride)}
               ${renderOddBox(loseLabel, o.lose, o.lose_dir)}
             </div>
+            ${g.history ? `<div class="history-line">${g.history}</div>` : ""}
           </article>
         `;
       }).join("");
@@ -526,7 +543,7 @@
       document.getElementById("changeBadge").textContent = changes.length ? `(${changes.length})` : "";
       const el = document.getElementById("changesList");
       if (!changes.length) {
-        el.innerHTML = `<div class="empty">아직 기록된 배당·기준점 변동이 없습니다.<br>자동 업데이트가 돌면서 변동 내역이 쌓여요.</div>`;
+        el.innerHTML = `<div class="empty">아직 기록된 배당·기준점 변동이 없습니다.</div>`;
         return;
       }
       el.innerHTML = changes.map(c => `
