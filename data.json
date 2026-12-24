@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-24 17:28 KST",
+  "updated_at": "2026-12-24 21:43 KST",
   "source": "wisetoto+odds",
   "round": "2026년 152회차",
   "game_year": "2026",
   "game_round": "152",
   "game_info_master_seq": "32296",
-  "total": 46,
+  "total": 28,
   "leagues": {
-    "KBL": 25,
-    "KOVO남": 8,
-    "KOVO여": 8,
-    "WKBL": 5
+    "KBL": 15,
+    "WKBL": 5,
+    "KOVO남": 4,
+    "KOVO여": 4
   },
   "types": {
-    "normal": 10,
-    "win5": 6,
-    "handicap": 10,
-    "total": 10,
-    "sum": 10
+    "normal": 6,
+    "win5": 4,
+    "handicap": 6,
+    "total": 6,
+    "sum": 6
   },
   "hojae": [
     {
@@ -76,7 +76,83 @@
       "note": "배트맨 1.23 이상일 때만 진입 (이하면 패스 · 예상 1.18)"
     }
   ],
-  "alerts": [],
+  "hojae_pm": [
+    {
+      "no": "0143",
+      "league": "KBL",
+      "time": "12.25(금) 14:00",
+      "bet_label": "일반",
+      "matchup": "고양소노 vs 울산모비",
+      "pick": "승 (1.52)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    },
+    {
+      "no": "0148",
+      "league": "KBL",
+      "time": "12.25(금) 14:00",
+      "bet_label": "일반",
+      "matchup": "창원LG vs 한국가스",
+      "pick": "패 (1.37)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    },
+    {
+      "no": "0153",
+      "league": "KOVO남",
+      "time": "12.25(금) 14:00",
+      "bet_label": "일반",
+      "matchup": "OK저축 vs 대한항공",
+      "pick": "패 (1.40)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    },
+    {
+      "no": "0157",
+      "league": "WKBL",
+      "time": "12.25(금) 16:00",
+      "bet_label": "일반",
+      "matchup": "삼성생명 vs 신한은행",
+      "pick": "패 (1.60)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    },
+    {
+      "no": "0162",
+      "league": "KOVO여",
+      "time": "12.25(금) 16:00",
+      "bet_label": "일반",
+      "matchup": "대전정관 vs GS칼텍스",
+      "pick": "패 (1.56)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    }
+  ],
+  "alerts": [
+    {
+      "at": "12.24 18:30",
+      "level": "featured",
+      "title": "[농구 · A등급(유망)] Suwon KT Sonicboom vs Anyang Jungkwanjang Red Boosters",
+      "detail": "Korean - KBL · 시작 12/24 19:00 | 승무패/승패 원정(Anyang Jungkwanjang Red Boosters) | 2.33→2.2 (-5.6%) | 배트맨 2.09 이상일 때만 진입 (이하면 패스 · 예상 1.94)"
+    },
+    {
+      "at": "12.24 18:30",
+      "level": "featured",
+      "title": "[농구 · A등급(유망)] Suwon KT Sonicboom vs Anyang Jungkwanjang Red Boosters",
+      "detail": "Korean - KBL · 시작 12/24 19:00 | 핸디캡(-3) 홈 | 1.98→1.869 (-5.6%) | 배트맨 1.78 이상일 때만 진입 (이하면 패스 · 예상 1.64)"
+    },
+    {
+      "at": "12.24 18:00",
+      "level": "featured",
+      "title": "[농구 · A등급(유망)] Busan KCC Egis vs Wonju Dongbu Promy",
+      "detail": "Korean - KBL · 시작 12/24 19:00 | 언더/오버(177) 오버 | 2.29→2.15 (-6.1%) | 배트맨 2.04 이상일 때만 진입 (이하면 패스 · 예상 1.89)"
+    }
+  ],
   "injuries": [],
   "changes": [
     {
@@ -249,420 +325,6 @@
     }
   ],
   "games": [
-    {
-      "no": "0125",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "부산KCC",
-      "away": "원주DB",
-      "matchup": "부산KCC vs 원주DB",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.65 배 → (변경) 1.75 배 | 패 (기존) 1.93 배 → (변경) 1.81 배",
-      "odds": {
-        "win": 1.75,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.81,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0126",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "win5",
-      "bet_label": "승⑤패",
-      "line": "",
-      "home": "부산KCC",
-      "away": "원주DB",
-      "matchup": "부산KCC vs 원주DB",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 2.30 배 → (변경) 2.46 배 | ⓹ (기존) 2.90 배 → (변경) 2.90 배 | 패 (기존) 2.80 배 → (변경) 2.60 배",
-      "odds": {
-        "win": 2.46,
-        "win_dir": "up",
-        "draw": 2.9,
-        "draw_dir": "",
-        "lose": 2.6,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0127",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -1.5",
-      "line": "-1.5",
-      "home": "부산KCC",
-      "away": "원주DB",
-      "matchup": "부산KCC vs 원주DB",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.76 배 → (변경) 1.87 배 | 패 (기존) 1.80 배 → (변경) 1.70 배",
-      "odds": {
-        "win": 1.87,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.7,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0128",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 174.5",
-      "line": "174.5",
-      "home": "부산KCC",
-      "away": "원주DB",
-      "matchup": "부산KCC vs 원주DB",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.77,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.79,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0129",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "부산KCC",
-      "away": "원주DB",
-      "matchup": "부산KCC vs 원주DB",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0130",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "KT소닉붐",
-      "away": "안양정관",
-      "matchup": "KT소닉붐 vs 안양정관",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.64 배 → (변경) 1.53 배 | 패 (기존) 1.95 배 → (변경) 2.13 배",
-      "odds": {
-        "win": 1.53,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.13,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0131",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "win5",
-      "bet_label": "승⑤패",
-      "line": "",
-      "home": "KT소닉붐",
-      "away": "안양정관",
-      "matchup": "KT소닉붐 vs 안양정관",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 2.27 배 → (변경) 2.16 배 | ⓹ (기존) 2.90 배 → (변경) 2.70 배 | 패 (기존) 2.85 배 → (변경) 3.30 배",
-      "odds": {
-        "win": 2.16,
-        "win_dir": "down",
-        "draw": 2.7,
-        "draw_dir": "down",
-        "lose": 3.3,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0132",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -2.5",
-      "line": "-2.5",
-      "home": "KT소닉붐",
-      "away": "안양정관",
-      "matchup": "KT소닉붐 vs 안양정관",
-      "single_ok": true,
-      "history": "-1차- | 핸디 (기존) H -1.5 → (변경) H -2.5",
-      "odds": {
-        "win": 1.74,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.82,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0133",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 165.5",
-      "line": "165.5",
-      "home": "KT소닉붐",
-      "away": "안양정관",
-      "matchup": "KT소닉붐 vs 안양정관",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.77,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.79,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0134",
-      "time": "12.24(목) 19:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "KT소닉붐",
-      "away": "안양정관",
-      "matchup": "KT소닉붐 vs 안양정관",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0135",
-      "time": "12.24(목) 19:00",
-      "league": "KOVO남",
-      "sport": "volleyball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "KB손보",
-      "away": "삼성화재",
-      "matchup": "KB손보 vs 삼성화재",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.21,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.49,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0136",
-      "time": "12.24(목) 19:00",
-      "league": "KOVO남",
-      "sport": "volleyball",
-      "bet_type": "handicap",
-      "bet_label": "H +1.5",
-      "line": "+1.5",
-      "home": "KB손보",
-      "away": "삼성화재",
-      "matchup": "KB손보 vs 삼성화재",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.58 배 → (변경) 1.63 배 | 패 (기존) 2.04 배 → (변경) 1.96 배",
-      "odds": {
-        "win": 1.63,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.96,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0137",
-      "time": "12.24(목) 19:00",
-      "league": "KOVO남",
-      "sport": "volleyball",
-      "bet_type": "total",
-      "bet_label": "U 186.5",
-      "line": "186.5",
-      "home": "KB손보",
-      "away": "삼성화재",
-      "matchup": "KB손보 vs 삼성화재",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.78,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.78,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0138",
-      "time": "12.24(목) 19:00",
-      "league": "KOVO남",
-      "sport": "volleyball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "KB손보",
-      "away": "삼성화재",
-      "matchup": "KB손보 vs 삼성화재",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0139",
-      "time": "12.24(목) 19:00",
-      "league": "KOVO여",
-      "sport": "volleyball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "흥국생명",
-      "away": "SOOP",
-      "matchup": "흥국생명 vs SOOP",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.29,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.87,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0140",
-      "time": "12.24(목) 19:00",
-      "league": "KOVO여",
-      "sport": "volleyball",
-      "bet_type": "handicap",
-      "bet_label": "H -1.5",
-      "line": "-1.5",
-      "home": "흥국생명",
-      "away": "SOOP",
-      "matchup": "흥국생명 vs SOOP",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.64 배 → (변경) 1.59 배 | 패 (기존) 1.95 배 → (변경) 2.02 배",
-      "odds": {
-        "win": 1.59,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.02,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0141",
-      "time": "12.24(목) 19:00",
-      "league": "KOVO여",
-      "sport": "volleyball",
-      "bet_type": "total",
-      "bet_label": "U 179.5",
-      "line": "179.5",
-      "home": "흥국생명",
-      "away": "SOOP",
-      "matchup": "흥국생명 vs SOOP",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.78,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.78,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0142",
-      "time": "12.24(목) 19:00",
-      "league": "KOVO여",
-      "sport": "volleyball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "흥국생명",
-      "away": "SOOP",
-      "matchup": "흥국생명 vs SOOP",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
     {
       "no": "0143",
       "time": "12.25(금) 14:00",
