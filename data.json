@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25 21:31 KST",
+  "updated_at": "2026-12-26 04:13 KST",
   "source": "wisetoto+odds",
   "round": "2026년 153회차",
   "game_year": "2026",
   "game_round": "153",
   "game_info_master_seq": "32316",
-  "total": 299,
+  "total": 295,
   "leagues": {
-    "NBA": 100,
+    "NBA": 96,
     "EPL": 51,
     "EFL챔": 48,
     "KBL": 30,
@@ -20,10 +20,10 @@
     "남농EASL": 4
   },
   "types": {
-    "normal": 69,
-    "handicap": 82,
-    "total": 69,
-    "sum": 69,
+    "normal": 68,
+    "handicap": 81,
+    "total": 68,
+    "sum": 68,
     "win5": 10
   },
   "hojae": [
@@ -72,15 +72,15 @@
       "note": "배트맨 1.18 이상일 때만 진입 (이하면 패스 · 예상 1.13)"
     },
     {
-      "league": "세리에A",
-      "matchup": "Como vs Lecce",
-      "time": "2027-01-03 14:00",
-      "side": "Como",
-      "pinn_odd": 1.28,
-      "prob": 74.4,
-      "fair_88": 1.18,
-      "cutoff": 1.23,
-      "note": "배트맨 1.23 이상일 때만 진입 (이하면 패스 · 예상 1.18)"
+      "league": "NBA",
+      "matchup": "New York Knicks vs San Antonio Spurs",
+      "time": "2026-12-25 17:11",
+      "side": "San Antonio Spurs",
+      "pinn_odd": 1.26,
+      "prob": 76.5,
+      "fair_88": 1.15,
+      "cutoff": 1.2,
+      "note": "배트맨 1.20 이상일 때만 진입 (이하면 패스 · 예상 1.15)"
     }
   ],
   "hojae_pm": [
@@ -528,98 +528,6 @@
     }
   ],
   "games": [
-    {
-      "no": "0171",
-      "time": "12.26(토) 02:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "뉴욕닉스",
-      "away": "샌안스퍼",
-      "matchup": "뉴욕닉스 vs 샌안스퍼",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 2.69,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.33,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0172",
-      "time": "12.26(토) 02:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H +5.5",
-      "line": "+5.5",
-      "home": "뉴욕닉스",
-      "away": "샌안스퍼",
-      "matchup": "뉴욕닉스 vs 샌안스퍼",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.79,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.77,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0173",
-      "time": "12.26(토) 02:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 213.5",
-      "line": "213.5",
-      "home": "뉴욕닉스",
-      "away": "샌안스퍼",
-      "matchup": "뉴욕닉스 vs 샌안스퍼",
-      "single_ok": false,
-      "history": "-1차- | U (기존) 1.78 배 → (변경) 1.83 배 | O (기존) 1.78 배 → (변경) 1.73 배",
-      "odds": {
-        "win": 1.83,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.73,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0174",
-      "time": "12.26(토) 02:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "뉴욕닉스",
-      "away": "샌안스퍼",
-      "matchup": "뉴욕닉스 vs 샌안스퍼",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
     {
       "no": "0175",
       "time": "12.26(토) 04:30",
