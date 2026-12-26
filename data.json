@@ -1,30 +1,29 @@
 {
-  "updated_at": "2026-12-26 14:00 KST",
+  "updated_at": "2026-12-26 20:36 KST",
   "source": "wisetoto+odds",
   "round": "2026년 153회차",
   "game_year": "2026",
   "game_round": "153",
   "game_info_master_seq": "32316",
-  "total": 279,
+  "total": 243,
   "leagues": {
     "NBA": 80,
     "EPL": 51,
     "EFL챔": 48,
-    "KBL": 30,
-    "WKBL": 20,
-    "A리그": 16,
-    "KOVO남": 8,
-    "KOVO여": 8,
+    "KBL": 20,
+    "A리그": 12,
+    "WKBL": 10,
     "일본FA컵": 8,
     "ACLE": 6,
-    "남농EASL": 4
+    "KOVO남": 4,
+    "KOVO여": 4
   },
   "types": {
-    "normal": 64,
-    "win5": 10,
-    "handicap": 77,
-    "total": 64,
-    "sum": 64
+    "normal": 56,
+    "handicap": 69,
+    "total": 56,
+    "sum": 56,
+    "win5": 6
   },
   "hojae": [
     {
@@ -72,75 +71,171 @@
       "note": "배트맨 1.18 이상일 때만 진입 (이하면 패스 · 예상 1.13)"
     },
     {
-      "league": "세리에A",
-      "matchup": "Como vs Lecce",
-      "time": "2027-01-03 14:00",
-      "side": "Como",
+      "league": "NBA",
+      "matchup": "Los Angeles Clippers vs Memphis Grizzlies",
+      "time": "2026-12-27 03:40",
+      "side": "Memphis Grizzlies",
       "pinn_odd": 1.28,
-      "prob": 74.4,
-      "fair_88": 1.18,
-      "cutoff": 1.23,
-      "note": "배트맨 1.23 이상일 때만 진입 (이하면 패스 · 예상 1.18)"
+      "prob": 75.3,
+      "fair_88": 1.17,
+      "cutoff": 1.22,
+      "note": "배트맨 1.22 이상일 때만 진입 (이하면 패스 · 예상 1.17)"
     }
   ],
   "hojae_pm": [
     {
-      "no": "0191",
-      "league": "KBL",
-      "time": "12.26(토) 14:00",
-      "bet_label": "일반",
-      "matchup": "원주DB vs 안양정관",
-      "pick": "승 (1.63 ↓)",
-      "score": 90,
-      "reason": "배당 하락↓ · 안정 구간 · 한경기 · 변경 1.77→1.63",
+      "no": "0362",
+      "league": "일본FA컵",
+      "time": "12.27(일) 15:05",
+      "bet_label": "U 2.5",
+      "matchup": "가시마A vs 요코FC",
+      "pick": "오버 (1.54 ↓)",
+      "score": 82,
+      "reason": "배당 하락↓ · 안정 구간 · 한경기 · 변경 1.65→1.54",
       "single_ok": true
     },
     {
-      "no": "0211",
-      "league": "KOVO여",
-      "time": "12.26(토) 16:00",
-      "bet_label": "H -1.5",
-      "matchup": "도로공사 vs IBK기업",
-      "pick": "승 (1.59 ↓)",
-      "score": 67,
-      "reason": "배당 하락↓ · 안정 구간 · 한경기 · 변경 1.64→1.59",
+      "no": "0229",
+      "league": "EFL챔",
+      "time": "12.26(토) 21:30",
+      "bet_label": "U 2.5",
+      "matchup": "볼턴W vs 번리",
+      "pick": "오버 (1.48 ↓)",
+      "score": 71,
+      "reason": "배당 하락↓ · 안정 구간 · 한경기 · 변경 1.54→1.48",
       "single_ok": true
     },
     {
-      "no": "0203",
-      "league": "KOVO남",
-      "time": "12.26(토) 14:00",
-      "bet_label": "U 184.5",
-      "matchup": "현대캐피 vs 한국전력",
-      "pick": "오버 (1.73 ↓)",
-      "score": 66,
-      "reason": "배당 하락↓ · 안정 구간 · 한경기 · 변경 1.78→1.73",
+      "no": "0238",
+      "league": "EPL",
+      "time": "12.26(토) 21:30",
+      "bet_label": "U 2.5",
+      "matchup": "A빌라 vs 리즈U",
+      "pick": "오버 (1.69 ↓)",
+      "score": 69,
+      "reason": "배당 하락↓ · 안정 구간 · 한경기 · 변경 1.75→1.69",
       "single_ok": true
     },
     {
-      "no": "0197",
-      "league": "WKBL",
-      "time": "12.26(토) 14:00",
-      "bet_label": "승⑤패",
-      "matchup": "KB스타즈 vs 하나은행",
-      "pick": "승 (1.49 ↓)",
-      "score": 60,
-      "reason": "배당 하락↓ · 안정 구간 · 한경기 · 변경 1.51→1.49",
-      "single_ok": true
-    },
-    {
-      "no": "0224",
+      "no": "0382",
       "league": "A리그",
-      "time": "12.26(토) 17:40",
-      "bet_label": "H -1.0",
-      "matchup": "웨스원더 vs 뉴캐제츠",
-      "pick": "패 (2.08 ↓)",
-      "score": 56,
-      "reason": "배당 하락↓ · 한경기 · 변경 2.15→2.08",
+      "time": "12.27(일) 18:00",
+      "bet_label": "일반",
+      "matchup": "애들유나 vs 센트매리",
+      "pick": "승 (1.66)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    },
+    {
+      "no": "0386",
+      "league": "EPL",
+      "time": "12.27(일) 23:00",
+      "bet_label": "일반",
+      "matchup": "코번트리 vs 첼시",
+      "pick": "패 (1.55)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
       "single_ok": true
     }
   ],
   "alerts": [
+    {
+      "at": "12.26 20:30",
+      "level": "featured",
+      "title": "[축구 · A등급(유망)] Sheffield United vs Middlesbrough",
+      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/26 21:30 | 핸디캡(-1.25) 원정 | 3.61→3.42 (-5.3%) | 배트맨 3.18 이상일 때만 진입 (이하면 패스 · 예상 3.01)"
+    },
+    {
+      "at": "12.26 20:00",
+      "level": "featured",
+      "title": "[축구 · S등급(최상급)] Al-Nassr vs Al Wasl",
+      "detail": "AFC - Champions League Elite · 시작 12/28 01:00 | 승무패/승패 원정(Al Wasl) | 3.73→3.36 (-9.9%) | 배트맨 3.12 이상일 때만 진입 (이하면 패스 · 예상 2.96)"
+    },
+    {
+      "at": "12.26 20:00",
+      "level": "featured",
+      "title": "[축구 · S등급(최상급)] Al-Nassr vs Al Wasl",
+      "detail": "AFC - Champions League Elite · 시작 12/28 01:00 | 핸디캡(0) 원정 | 2.89→2.58 (-10.7%) | 배트맨 2.40 이상일 때만 진입 (이하면 패스 · 예상 2.27)"
+    },
+    {
+      "at": "12.26 19:30",
+      "level": "featured",
+      "title": "[축구 · A등급(유망)] Hull City vs 리버풀 (Liverpool)",
+      "detail": "잉글랜드 프리미어리그 (England - Premier League) · 시작 12/27 02:30 | 승무패/승패 홈(Hull City) | 6.53→6.2 (-5.0%) | 배트맨 5.77 이상일 때만 진입 (이하면 패스 · 예상 5.46)"
+    },
+    {
+      "at": "12.26 18:21",
+      "level": "featured",
+      "title": "[축구 · S등급(최상급)] Al-Nassr vs Al Wasl",
+      "detail": "AFC - Champions League Elite · 시작 12/28 01:00 | 핸디캡(-0.25) 원정 | 3.3→3.06 (-7.3%) | 배트맨 2.85 이상일 때만 진입 (이하면 패스 · 예상 2.69)"
+    },
+    {
+      "at": "12.26 17:30",
+      "level": "featured",
+      "title": "[축구 · S등급(최상급)] 에버튼 (Everton) vs Sunderland",
+      "detail": "잉글랜드 프리미어리그 (England - Premier League) · 시작 12/27 00:00 | 언더/오버(3) 오버 | 3.45→3.2 (-7.2%) | 배트맨 2.98 이상일 때만 진입 (이하면 패스 · 예상 2.82)"
+    },
+    {
+      "at": "12.26 16:30",
+      "level": "featured",
+      "title": "[농구 · S등급(최상급)] Hong Kong Eastern Long Lions vs Taoyuan Pauian Pilots",
+      "detail": "East Asia Super League · 시작 12/26 17:10 | 언더/오버(175.5) 오버 | 2.02→1.833 (-9.3%) | 배트맨 1.74 이상일 때만 진입 (이하면 패스 · 예상 1.61)"
+    },
+    {
+      "at": "12.26 16:00",
+      "level": "featured",
+      "title": "[농구 · A등급(유망)] Suwon KT Sonicboom vs Busan KCC Egis",
+      "detail": "Korean - KBL · 시작 12/26 16:30 | 핸디캡(-8) 홈 | 2.37→2.21 (-6.8%) | 배트맨 2.10 이상일 때만 진입 (이하면 패스 · 예상 1.94)"
+    },
+    {
+      "at": "12.26 16:00",
+      "level": "featured",
+      "title": "[축구 · S등급(최상급)] Al-Nassr vs Al Wasl",
+      "detail": "AFC - Champions League Elite · 시작 12/28 01:00 | 승무패/승패 원정(Al Wasl) | 4.54→4.19 (-7.7%) | 배트맨 3.90 이상일 때만 진입 (이하면 패스 · 예상 3.69)"
+    },
+    {
+      "at": "12.26 16:00",
+      "level": "featured",
+      "title": "[축구 · S등급(최상급)] Al-Nassr vs Al Wasl",
+      "detail": "AFC - Champions League Elite · 시작 12/28 01:00 | 핸디캡(0) 원정 | 3.63→3.32 (-8.5%) | 배트맨 3.09 이상일 때만 진입 (이하면 패스 · 예상 2.92)"
+    },
+    {
+      "at": "12.26 16:00",
+      "level": "featured",
+      "title": "2폴 추천 조합 후보 (합산 6.49배+)",
+      "detail": "① Al-Nassr vs Al Wasl (핸디캡(0) 원정 / -8.5%) | ② Suwon KT Sonicboom vs Busan KCC Egis (핸디캡(-8) 홈 / -6.8%)"
+    },
+    {
+      "at": "12.26 14:30",
+      "level": "featured",
+      "title": "[농구 · A등급(유망)] Hong Kong Eastern Long Lions vs Taoyuan Pauian Pilots",
+      "detail": "East Asia Super League · 시작 12/26 17:10 | 승무패/승패 홈(Hong Kong Eastern Long Lions) | 1.699→1.606 (-5.5%) | 배트맨 1.53 이상일 때만 진입 (이하면 패스 · 예상 1.41)"
+    },
+    {
+      "at": "12.26 14:30",
+      "level": "featured",
+      "title": "[농구 · A등급(유망)] Hong Kong Eastern Long Lions vs Taoyuan Pauian Pilots",
+      "detail": "East Asia Super League · 시작 12/26 17:10 | 핸디캡(-2.5) 홈 | 1.892→1.763 (-6.8%) | 배트맨 1.67 이상일 때만 진입 (이하면 패스 · 예상 1.55)"
+    },
+    {
+      "at": "12.26 14:30",
+      "level": "featured",
+      "title": "[축구 · S등급(최상급)] Hull City vs 리버풀 (Liverpool)",
+      "detail": "잉글랜드 프리미어리그 (England - Premier League) · 시작 12/27 02:30 | 언더/오버(4) 오버 | 3.05→2.81 (-7.9%) | 배트맨 2.61 이상일 때만 진입 (이하면 패스 · 예상 2.47)"
+    },
+    {
+      "at": "12.26 14:30",
+      "level": "featured",
+      "title": "[축구 · S등급(최상급)] Preston North End vs Derby County",
+      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/27 00:00 | 언더/오버(1.5) 언더 | 3.57→3.27 (-8.4%) | 배트맨 3.04 이상일 때만 진입 (이하면 패스 · 예상 2.88)"
+    },
+    {
+      "at": "12.26 14:30",
+      "level": "featured",
+      "title": "2폴 추천 조합 후보 (합산 7.93배+)",
+      "detail": "① Preston North End vs Derby County (언더/오버(1.5) 언더 / -8.4%) | ② Hull City vs 리버풀 (Liverpool) (언더/오버(4) 오버 / -7.9%)"
+    },
     {
       "at": "12.26 13:30",
       "level": "featured",
@@ -224,106 +319,255 @@
       "level": "featured",
       "title": "[축구 · S등급(최상급)] Al-Nassr vs Al Wasl",
       "detail": "AFC - Champions League Elite · 시작 12/28 01:00 | 언더/오버(2.5) 언더 | 3.45→2.97 (-13.9%) | 배트맨 2.76 이상일 때만 진입 (이하면 패스 · 예상 2.61)"
-    },
-    {
-      "at": "12.26 08:30",
-      "level": "featured",
-      "title": "[축구 · A등급(유망)] Bolton Wanderers vs Burnley",
-      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/26 21:30 | 승무패/승패 원정(Burnley) | 2.93→2.78 (-5.1%) | 배트맨 2.59 이상일 때만 진입 (이하면 패스 · 예상 2.45)"
-    },
-    {
-      "at": "12.26 08:30",
-      "level": "featured",
-      "title": "[축구 · A등급(유망)] Bolton Wanderers vs Burnley",
-      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/26 21:30 | 핸디캡(-0.75) 원정 | 3.59→3.37 (-6.1%) | 배트맨 3.13 이상일 때만 진입 (이하면 패스 · 예상 2.97)"
-    },
-    {
-      "at": "12.26 08:30",
-      "level": "featured",
-      "title": "[축구 · A등급(유망)] Wolverhampton vs Swansea City",
-      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/27 00:00 | 승무패/승패 원정(Swansea City) | 5.99→5.61 (-6.3%) | 배트맨 5.22 이상일 때만 진입 (이하면 패스 · 예상 4.94)"
-    },
-    {
-      "at": "12.26 08:30",
-      "level": "featured",
-      "title": "[축구 · A등급(유망)] Preston North End vs Derby County",
-      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/27 00:00 | 핸디캡(-1) 원정 | 4.93→4.6 (-6.7%) | 배트맨 4.28 이상일 때만 진입 (이하면 패스 · 예상 4.05)"
-    },
-    {
-      "at": "12.26 08:30",
-      "level": "featured",
-      "title": "[축구 · A등급(유망)] Wolverhampton vs Swansea City",
-      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/27 00:00 | 핸디캡(0) 원정 | 4.72→4.39 (-7.0%) | 배트맨 4.08 이상일 때만 진입 (이하면 패스 · 예상 3.86)"
-    },
-    {
-      "at": "12.26 08:30",
-      "level": "featured",
-      "title": "2폴 추천 조합 후보 (합산 17.46배+)",
-      "detail": "① Wolverhampton vs Swansea City (핸디캡(0) 원정 / -7.0%) | ② Preston North End vs Derby County (핸디캡(-1) 원정 / -6.7%)"
-    },
-    {
-      "at": "12.25 21:00",
-      "level": "featured",
-      "title": "[농구 · A등급(유망)] Minnesota Timberwolves vs Oklahoma City Thunder",
-      "detail": "NBA · 시작 12/26 10:10 | 승무패/승패 원정(Oklahoma City Thunder) | 2.74→2.58 (-5.8%) | 배트맨 2.45 이상일 때만 진입 (이하면 패스 · 예상 2.27)"
-    },
-    {
-      "at": "12.25 21:00",
-      "level": "featured",
-      "title": "[농구 · A등급(유망)] Minnesota Timberwolves vs Oklahoma City Thunder",
-      "detail": "NBA · 시작 12/26 10:10 | 핸디캡(5.5) 원정 | 1.934→1.819 (-6.0%) | 배트맨 1.73 이상일 때만 진입 (이하면 패스 · 예상 1.60)"
-    },
-    {
-      "at": "12.25 20:30",
-      "level": "featured",
-      "title": "[농구 · A등급(유망)] Golden State Warriors vs Denver Nuggets",
-      "detail": "NBA · 시작 12/26 12:40 | 언더/오버(233.5) 오버 | 1.884→1.787 (-5.2%) | 배트맨 1.70 이상일 때만 진입 (이하면 패스 · 예상 1.57)"
-    },
-    {
-      "at": "12.25 15:00",
-      "level": "featured",
-      "title": "[축구 · A등급(유망)] Preston North End vs Derby County",
-      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/27 00:00 | 언더/오버(3) 오버 | 2.78→2.64 (-5.0%) | 배트맨 2.46 이상일 때만 진입 (이하면 패스 · 예상 2.32)"
-    },
-    {
-      "at": "12.25 15:00",
-      "level": "featured",
-      "title": "[축구 · A등급(유망)] Queens Park Rangers vs Bristol City",
-      "detail": "잉글랜드 챔피언십 (England - Championship) · 시작 12/27 00:00 | 언더/오버(4.5) 오버 | 5.12→4.81 (-6.0%) | 배트맨 4.47 이상일 때만 진입 (이하면 패스 · 예상 4.23)"
-    },
-    {
-      "at": "12.25 15:00",
-      "level": "featured",
-      "title": "2폴 추천 조합 후보 (합산 11.00배+)",
-      "detail": "① Queens Park Rangers vs Bristol City (언더/오버(4.5) 오버 / -6.0%) | ② Preston North End vs Derby County (언더/오버(3) 오버 / -5.0%)"
-    },
-    {
-      "at": "12.25 14:30",
-      "level": "featured",
-      "title": "[농구 · A등급(유망)] New York Knicks vs San Antonio Spurs",
-      "detail": "NBA · 시작 12/26 02:10 | 언더/오버(211) 언더 | 2.27→2.13 (-6.2%) | 배트맨 2.02 이상일 때만 진입 (이하면 패스 · 예상 1.87)"
-    },
-    {
-      "at": "12.25 13:30",
-      "level": "featured",
-      "title": "[농구 · A등급(유망)] Goyang Skygunners vs Mobis Phoebus",
-      "detail": "Korean - KBL · 시작 12/25 14:00 | 언더/오버(167.5) 언더 | 2.29→2.14 (-6.5%) | 배트맨 2.03 이상일 때만 진입 (이하면 패스 · 예상 1.88)"
-    },
-    {
-      "at": "12.25 12:30",
-      "level": "featured",
-      "title": "[농구 · A등급(유망)] Seoul SK Knights vs Samsung Thunders",
-      "detail": "Korean - KBL · 시작 12/25 16:30 | 언더/오버(160.5) 오버 | 2.03→1.917 (-5.6%) | 배트맨 1.82 이상일 때만 진입 (이하면 패스 · 예상 1.69)"
-    },
-    {
-      "at": "12.25 11:00",
-      "level": "featured",
-      "title": "[농구 · A등급(유망)] Seoul SK Knights vs Samsung Thunders",
-      "detail": "Korean - KBL · 시작 12/25 16:30 | 핸디캡(6) 원정 | 1.847→1.751 (-5.2%) | 배트맨 1.66 이상일 때만 진입 (이하면 패스 · 예상 1.54)"
     }
   ],
   "injuries": [],
   "changes": [
+    {
+      "no": "0229",
+      "league": "EFL챔",
+      "matchup": "볼턴W vs 번리",
+      "diff": "승 2.11→2.23 · 패 1.54→1.48",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0235",
+      "league": "EPL",
+      "matchup": "A빌라 vs 리즈U",
+      "diff": "승 2.02→1.98 · 무 3.30→3.25 · 패 2.95→3.10",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0236",
+      "league": "EPL",
+      "matchup": "A빌라 vs 리즈U",
+      "diff": "승 3.95→3.80 · 무 3.60→3.55 · 패 1.65→1.69",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0237",
+      "league": "EPL",
+      "matchup": "A빌라 vs 리즈U",
+      "diff": "승 9.30→8.10 · 무 6.00→5.80 · 패 1.16→1.19",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0238",
+      "league": "EPL",
+      "matchup": "A빌라 vs 리즈U",
+      "diff": "승 1.81→1.88 · 패 1.75→1.69",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0244",
+      "league": "EFL챔",
+      "matchup": "카디프C vs 밀월",
+      "diff": "승 1.99→1.91 · 패 2.70→2.85",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0245",
+      "league": "EFL챔",
+      "matchup": "카디프C vs 밀월",
+      "diff": "승 3.60→3.35 · 패 1.66→1.72",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0246",
+      "league": "EFL챔",
+      "matchup": "카디프C vs 밀월",
+      "diff": "승 1.61→1.66 · 패 1.99→1.92",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0261",
+      "league": "EFL챔",
+      "matchup": "프레스턴 vs 더비카운",
+      "diff": "승 4.80→5.10 · 무 3.75→4.00 · 패 1.51→1.45",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0303",
+      "league": "EPL",
+      "matchup": "헐시티 vs 리버풀",
+      "diff": "승 1.55→1.67 · 패 2.09→1.91",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0306",
+      "league": "NBA",
+      "matchup": "워싱위저 vs 포틀트레",
+      "diff": "기준 0.0→+5.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0307",
+      "league": "NBA",
+      "matchup": "워싱위저 vs 포틀트레",
+      "diff": "기준 0.0→223.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0309",
+      "league": "EPL",
+      "matchup": "뉴캐슬U vs 맨체스C",
+      "diff": "승 3.35→3.00 · 무 3.75→3.65 · 패 1.75→1.89",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0310",
+      "league": "EPL",
+      "matchup": "뉴캐슬U vs 맨체스C",
+      "diff": "승 1.89→1.75 · 무 3.65→3.75 · 패 3.00→3.35",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0311",
+      "league": "EPL",
+      "matchup": "뉴캐슬U vs 맨체스C",
+      "diff": "승 1.29→1.24 · 무 5.20→5.40 · 패 5.90→6.90",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0315",
+      "league": "NBA",
+      "matchup": "애틀호크 vs 샬럿호네",
+      "diff": "기준 0.0→-5.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0316",
+      "league": "NBA",
+      "matchup": "애틀호크 vs 샬럿호네",
+      "diff": "기준 0.0→215.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0319",
+      "league": "NBA",
+      "matchup": "유타재즈 vs 인디페이",
+      "diff": "기준 0.0→+3.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0320",
+      "league": "NBA",
+      "matchup": "유타재즈 vs 인디페이",
+      "diff": "기준 0.0→232.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0323",
+      "league": "NBA",
+      "matchup": "브루네츠 vs 뉴올펠리",
+      "diff": "기준 0.0→-2.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0324",
+      "league": "NBA",
+      "matchup": "브루네츠 vs 뉴올펠리",
+      "diff": "기준 0.0→226.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0327",
+      "league": "NBA",
+      "matchup": "올랜매직 vs 토론랩터",
+      "diff": "기준 0.0→-3.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0328",
+      "league": "NBA",
+      "matchup": "올랜매직 vs 토론랩터",
+      "diff": "기준 0.0→216.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0331",
+      "league": "NBA",
+      "matchup": "시카불스 vs 디트피스",
+      "diff": "기준 0.0→+3.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0332",
+      "league": "NBA",
+      "matchup": "시카불스 vs 디트피스",
+      "diff": "기준 0.0→227.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0335",
+      "league": "NBA",
+      "matchup": "댈러매버 vs 피닉선즈",
+      "diff": "기준 0.0→-3.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0336",
+      "league": "NBA",
+      "matchup": "댈러매버 vs 피닉선즈",
+      "diff": "기준 0.0→223.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0339",
+      "league": "NBA",
+      "matchup": "LA클리퍼 vs 멤피그리",
+      "diff": "기준 0.0→+8.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0340",
+      "league": "NBA",
+      "matchup": "LA클리퍼 vs 멤피그리",
+      "diff": "기준 0.0→220.5",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0362",
+      "league": "일본FA컵",
+      "matchup": "가시마A vs 요코FC",
+      "diff": "승 1.93→2.11 · 패 1.65→1.54",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0391",
+      "league": "ACLE",
+      "matchup": "S알나스 vs 알와슬",
+      "diff": "승 1.54→1.61 · 무 4.10→4.15 · 패 4.10→3.65",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0392",
+      "league": "ACLE",
+      "matchup": "S알나스 vs 알와슬",
+      "diff": "승 2.50→2.70 · 무 3.75→4.00 · 패 2.13→1.94",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0393",
+      "league": "ACLE",
+      "matchup": "S알나스 vs 알와슬",
+      "diff": "승 4.45→4.80 · 무 4.50→4.90 · 패 1.45→1.38",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0394",
+      "league": "ACLE",
+      "matchup": "S알나스 vs 알와슬",
+      "diff": "승 5.84→7.49 · 패 1.05→1.01",
+      "at": "2026-12-26 20:36 KST"
+    },
+    {
+      "no": "0395",
+      "league": "ACLE",
+      "matchup": "S알나스 vs 알와슬",
+      "diff": "승 1.65→1.70 · 패 1.93→1.87",
+      "at": "2026-12-26 20:36 KST"
+    },
     {
       "no": "0191",
       "league": "KBL",
@@ -360,1094 +604,98 @@
       "at": "2026-12-26 14:00 KST"
     },
     {
-      "no": "0211",
-      "league": "KOVO여",
-      "matchup": "도로공사 vs IBK기업",
-      "diff": "승 1.64→1.59 · 패 1.95→2.02",
-      "at": "2026-12-26 14:00 KST"
-    },
-    {
-      "no": "0212",
-      "league": "KOVO여",
-      "matchup": "도로공사 vs IBK기업",
-      "diff": "승 1.78→1.83 · 패 1.78→1.73",
-      "at": "2026-12-26 14:00 KST"
-    },
-    {
-      "no": "0223",
-      "league": "A리그",
-      "matchup": "웨스원더 vs 뉴캐제츠",
-      "diff": "승 1.58→1.65 · 무 4.20→4.10 · 패 3.75→3.50",
-      "at": "2026-12-26 14:00 KST"
-    },
-    {
-      "no": "0224",
-      "league": "A리그",
-      "matchup": "웨스원더 vs 뉴캐제츠",
-      "diff": "승 2.45→2.55 · 패 2.15→2.08",
-      "at": "2026-12-26 14:00 KST"
-    },
-    {
-      "no": "0183",
-      "league": "NBA",
-      "matchup": "미네울브 vs 오클썬더",
-      "diff": "승 1.34→1.38 · 패 2.65→2.51",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0193",
-      "league": "KBL",
-      "matchup": "원주DB vs 안양정관",
-      "diff": "기준 0.0→-1.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0194",
-      "league": "KBL",
-      "matchup": "원주DB vs 안양정관",
-      "diff": "기준 0.0→165.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0198",
-      "league": "WKBL",
-      "matchup": "KB스타즈 vs 하나은행",
-      "diff": "기준 0.0→-7.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0199",
-      "league": "WKBL",
-      "matchup": "KB스타즈 vs 하나은행",
-      "diff": "기준 0.0→135.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0202",
-      "league": "KOVO남",
-      "matchup": "현대캐피 vs 한국전력",
-      "diff": "기준 0.0→-1.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0203",
-      "league": "KOVO남",
-      "matchup": "현대캐피 vs 한국전력",
-      "diff": "기준 0.0→184.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0207",
-      "league": "WKBL",
-      "matchup": "BNK썸 vs 우리은행",
-      "diff": "기준 0.0→+1.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0208",
-      "league": "WKBL",
-      "matchup": "BNK썸 vs 우리은행",
-      "diff": "기준 0.0→128.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0211",
-      "league": "KOVO여",
-      "matchup": "도로공사 vs IBK기업",
-      "diff": "기준 0.0→-1.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0212",
-      "league": "KOVO여",
-      "matchup": "도로공사 vs IBK기업",
-      "diff": "기준 0.0→178.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0216",
-      "league": "KBL",
-      "matchup": "KT소닉붐 vs 부산KCC",
-      "diff": "기준 0.0→-3.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0217",
-      "league": "KBL",
-      "matchup": "KT소닉붐 vs 부산KCC",
-      "diff": "기준 0.0→177.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0220",
-      "league": "남농EASL",
-      "matchup": "홍콩이스 vs 타오위파",
-      "diff": "기준 0.0→-1.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0221",
-      "league": "남농EASL",
-      "matchup": "홍콩이스 vs 타오위파",
-      "diff": "기준 0.0→174.5",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
       "no": "0276",
       "league": "EFL챔",
       "matchup": "울버햄튼 vs 스완지C",
-      "diff": "승 1.47→1.43 · 무 3.95→4.10 · 패 4.95→5.20",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 1.47 배 → (변경) 1.43 배 | 무 (기존) 3.95 배 → (변경) 4.10 배 | 패 (기존) 4.95 배 → (변경) 5.20 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0277",
       "league": "EFL챔",
       "matchup": "울버햄튼 vs 스완지C",
-      "diff": "승 2.40→2.26 · 무 3.35→3.50 · 패 2.37→2.45",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 2.40 배 → (변경) 2.26 배 | 무 (기존) 3.35 배 → (변경) 3.50 배 | 패 (기존) 2.37 배 → (변경) 2.45 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0278",
       "league": "EFL챔",
       "matchup": "울버햄튼 vs 스완지C",
-      "diff": "승 2.07→2.17 · 패 1.56→1.51",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | U (기존) 2.07 배 → (변경) 2.17 배 | O (기존) 1.56 배 → (변경) 1.51 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0285",
       "league": "EPL",
       "matchup": "풀럼 vs 브라이턴",
-      "diff": "승 3.40→3.65 · 패 1.80→1.73",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 3.40 배 → (변경) 3.65 배 | 무 (기존) 3.50 배 → (변경) 3.50 배 | 패 (기존) 1.80 배 → (변경) 1.73 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0286",
       "league": "EPL",
       "matchup": "풀럼 vs 브라이턴",
-      "diff": "승 1.84→1.91 · 무 3.45→3.40 · 패 3.30→3.15",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 1.84 배 → (변경) 1.91 배 | 무 (기존) 3.45 배 → (변경) 3.40 배 | 패 (기존) 3.30 배 → (변경) 3.15 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0287",
       "league": "EPL",
       "matchup": "풀럼 vs 브라이턴",
-      "diff": "승 1.25→1.29 · 무 5.20→5.00 · 패 6.90→6.20",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 1.25 배 → (변경) 1.29 배 | 무 (기존) 5.20 배 → (변경) 5.00 배 | 패 (기존) 6.90 배 → (변경) 6.20 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0300",
       "league": "EPL",
       "matchup": "헐시티 vs 리버풀",
-      "diff": "승 4.80→5.20 · 무 4.05→4.35 · 패 1.47→1.40",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 4.80 배 → (변경) 5.20 배 | 무 (기존) 4.05 배 → (변경) 4.35 배 | 패 (기존) 1.47 배 → (변경) 1.40 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0301",
       "league": "EPL",
       "matchup": "헐시티 vs 리버풀",
-      "diff": "승 2.40→2.50 · 무 3.45→3.65 · 패 2.33→2.16",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 2.40 배 → (변경) 2.50 배 | 무 (기존) 3.45 배 → (변경) 3.65 배 | 패 (기존) 2.33 배 → (변경) 2.16 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0302",
       "league": "EPL",
       "matchup": "헐시티 vs 리버풀",
-      "diff": "승 1.50→1.59 · 무 4.30→4.15 · 패 4.20→3.75",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0303",
-      "league": "EPL",
-      "matchup": "헐시티 vs 리버풀",
-      "diff": "승 1.48→1.55 · 패 2.23→2.09",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0391",
-      "league": "ACLE",
-      "matchup": "S알나스 vs 알와슬",
-      "diff": "승 1.50→1.54 · 무 4.20→4.10 · 패 4.30→4.10",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0392",
-      "league": "ACLE",
-      "matchup": "S알나스 vs 알와슬",
-      "diff": "승 2.35→2.50 · 무 3.60→3.75 · 패 2.31→2.13",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0393",
-      "league": "ACLE",
-      "matchup": "S알나스 vs 알와슬",
-      "diff": "승 4.15→4.45 · 무 4.45→4.50 · 패 1.49→1.45",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 1.50 배 → (변경) 1.59 배 | 무 (기존) 4.30 배 → (변경) 4.15 배 | 패 (기존) 4.20 배 → (변경) 3.75 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0402",
       "league": "EPL",
       "matchup": "크리스털 vs 아스널",
-      "diff": "승 5.80→6.10 · 무 4.35→4.40 · 패 1.36→1.34",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 5.80 배 → (변경) 6.10 배 | 무 (기존) 4.35 배 → (변경) 4.40 배 | 패 (기존) 1.36 배 → (변경) 1.34 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0403",
       "league": "EPL",
       "matchup": "크리스털 vs 아스널",
-      "diff": "승 2.75→2.85 · 무 3.40→3.45 · 패 2.09→2.02",
-      "at": "2026-12-26 08:30 KST"
+      "diff": "-1차- | 승 (기존) 2.75 배 → (변경) 2.85 배 | 무 (기존) 3.40 배 → (변경) 3.45 배 | 패 (기존) 2.09 배 → (변경) 2.02 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0404",
       "league": "EPL",
       "matchup": "크리스털 vs 아스널",
-      "diff": "승 1.64→1.69 · 무 4.00→3.95 · 패 3.60→3.45",
-      "at": "2026-12-26 08:30 KST"
-    },
-    {
-      "no": "0394",
-      "league": "ACLE",
-      "matchup": "S알나스 vs 알와슬",
-      "diff": "-1차- | 승 (기존) 5.55 배 → (변경) 5.84 배 | 패 (기존) 1.06 배 → (변경) 1.05 배",
-      "at": "2026-12-26 14:00 KST"
+      "diff": "-1차- | 승 (기존) 1.64 배 → (변경) 1.69 배 | 무 (기존) 4.00 배 → (변경) 3.95 배 | 패 (기존) 3.60 배 → (변경) 3.45 배",
+      "at": "2026-12-26 20:36 KST"
     },
     {
       "no": "0405",
       "league": "EPL",
       "matchup": "크리스털 vs 아스널",
       "diff": "-1차- | 승 (기존) 1.02 배 → (변경) 1.03 배 | 패 (기존) 6.98 배 → (변경) 6.55 배",
-      "at": "2026-12-26 14:00 KST"
+      "at": "2026-12-26 20:36 KST"
     }
   ],
   "games": [
-    {
-      "no": "0191",
-      "time": "12.26(토) 14:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "원주DB",
-      "away": "안양정관",
-      "matchup": "원주DB vs 안양정관",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.77 배 → (변경) 1.63 배 | 패 (기존) 1.79 배 → (변경) 1.96 배",
-      "odds": {
-        "win": 1.63,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.96,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0192",
-      "time": "12.26(토) 14:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "win5",
-      "bet_label": "승⑤패",
-      "line": "",
-      "home": "원주DB",
-      "away": "안양정관",
-      "matchup": "원주DB vs 안양정관",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 2.58 배 → (변경) 2.62 배 | ⓹ (기존) 2.75 배 → (변경) 2.65 배 | 패 (기존) 2.60 배 → (변경) 2.65 배 | | -2차- | 승 (기존) 2.62 배 → (변경) 2.33 배 | ⓹ (기존) 2.65 배 → (변경) 2.60 배 | 패 (기존) 2.65 배 → (변경) 3.10 배",
-      "odds": {
-        "win": 2.33,
-        "win_dir": "down",
-        "draw": 2.6,
-        "draw_dir": "down",
-        "lose": 3.1,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0193",
-      "time": "12.26(토) 14:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -1.5",
-      "line": "-1.5",
-      "home": "원주DB",
-      "away": "안양정관",
-      "matchup": "원주DB vs 안양정관",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.89 배 → (변경) 1.73 배 | 패 (기존) 1.68 배 → (변경) 1.83 배",
-      "odds": {
-        "win": 1.73,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.83,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0194",
-      "time": "12.26(토) 14:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 165.5",
-      "line": "165.5",
-      "home": "원주DB",
-      "away": "안양정관",
-      "matchup": "원주DB vs 안양정관",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.81,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.75,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0195",
-      "time": "12.26(토) 14:00",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "원주DB",
-      "away": "안양정관",
-      "matchup": "원주DB vs 안양정관",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0196",
-      "time": "12.26(토) 14:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "KB스타즈",
-      "away": "하나은행",
-      "matchup": "KB스타즈 vs 하나은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.18,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 3.62,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0197",
-      "time": "12.26(토) 14:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "win5",
-      "bet_label": "승⑤패",
-      "line": "",
-      "home": "KB스타즈",
-      "away": "하나은행",
-      "matchup": "KB스타즈 vs 하나은행",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.51 배 → (변경) 1.49 배 | ⓹ (기존) 3.00 배 → (변경) 3.15 배 | 패 (기존) 7.10 배 → (변경) 6.80 배",
-      "odds": {
-        "win": 1.49,
-        "win_dir": "down",
-        "draw": 3.15,
-        "draw_dir": "up",
-        "lose": 6.8,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0198",
-      "time": "12.26(토) 14:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -7.5",
-      "line": "-7.5",
-      "home": "KB스타즈",
-      "away": "하나은행",
-      "matchup": "KB스타즈 vs 하나은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.75,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.81,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0199",
-      "time": "12.26(토) 14:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 135.5",
-      "line": "135.5",
-      "home": "KB스타즈",
-      "away": "하나은행",
-      "matchup": "KB스타즈 vs 하나은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.81,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.75,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0200",
-      "time": "12.26(토) 14:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "KB스타즈",
-      "away": "하나은행",
-      "matchup": "KB스타즈 vs 하나은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0201",
-      "time": "12.26(토) 14:00",
-      "league": "KOVO남",
-      "sport": "volleyball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "현대캐피",
-      "away": "한국전력",
-      "matchup": "현대캐피 vs 한국전력",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.53,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.13,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0202",
-      "time": "12.26(토) 14:00",
-      "league": "KOVO남",
-      "sport": "volleyball",
-      "bet_type": "handicap",
-      "bet_label": "H -1.5",
-      "line": "-1.5",
-      "home": "현대캐피",
-      "away": "한국전력",
-      "matchup": "현대캐피 vs 한국전력",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.11,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.54,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0203",
-      "time": "12.26(토) 14:00",
-      "league": "KOVO남",
-      "sport": "volleyball",
-      "bet_type": "total",
-      "bet_label": "U 184.5",
-      "line": "184.5",
-      "home": "현대캐피",
-      "away": "한국전력",
-      "matchup": "현대캐피 vs 한국전력",
-      "single_ok": true,
-      "history": "-1차- | U (기존) 1.78 배 → (변경) 1.83 배 | O (기존) 1.78 배 → (변경) 1.73 배",
-      "odds": {
-        "win": 1.83,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.73,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0204",
-      "time": "12.26(토) 14:00",
-      "league": "KOVO남",
-      "sport": "volleyball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "현대캐피",
-      "away": "한국전력",
-      "matchup": "현대캐피 vs 한국전력",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0205",
-      "time": "12.26(토) 16:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "BNK썸",
-      "away": "우리은행",
-      "matchup": "BNK썸 vs 우리은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.84,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.72,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0206",
-      "time": "12.26(토) 16:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "win5",
-      "bet_label": "승⑤패",
-      "line": "",
-      "home": "BNK썸",
-      "away": "우리은행",
-      "matchup": "BNK썸 vs 우리은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.85,
-        "win_dir": "",
-        "draw": 2.55,
-        "draw_dir": "",
-        "lose": 2.55,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0207",
-      "time": "12.26(토) 16:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H +1.5",
-      "line": "+1.5",
-      "home": "BNK썸",
-      "away": "우리은행",
-      "matchup": "BNK썸 vs 우리은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.72,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.84,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0208",
-      "time": "12.26(토) 16:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 128.5",
-      "line": "128.5",
-      "home": "BNK썸",
-      "away": "우리은행",
-      "matchup": "BNK썸 vs 우리은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.77,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.79,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0209",
-      "time": "12.26(토) 16:00",
-      "league": "WKBL",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "BNK썸",
-      "away": "우리은행",
-      "matchup": "BNK썸 vs 우리은행",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0210",
-      "time": "12.26(토) 16:00",
-      "league": "KOVO여",
-      "sport": "volleyball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "도로공사",
-      "away": "IBK기업",
-      "matchup": "도로공사 vs IBK기업",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.29,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.87,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0211",
-      "time": "12.26(토) 16:00",
-      "league": "KOVO여",
-      "sport": "volleyball",
-      "bet_type": "handicap",
-      "bet_label": "H -1.5",
-      "line": "-1.5",
-      "home": "도로공사",
-      "away": "IBK기업",
-      "matchup": "도로공사 vs IBK기업",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.64 배 → (변경) 1.59 배 | 패 (기존) 1.95 배 → (변경) 2.02 배",
-      "odds": {
-        "win": 1.59,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.02,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0212",
-      "time": "12.26(토) 16:00",
-      "league": "KOVO여",
-      "sport": "volleyball",
-      "bet_type": "total",
-      "bet_label": "U 178.5",
-      "line": "178.5",
-      "home": "도로공사",
-      "away": "IBK기업",
-      "matchup": "도로공사 vs IBK기업",
-      "single_ok": true,
-      "history": "-1차- | U (기존) 1.78 배 → (변경) 1.83 배 | O (기존) 1.78 배 → (변경) 1.73 배",
-      "odds": {
-        "win": 1.83,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.73,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0213",
-      "time": "12.26(토) 16:00",
-      "league": "KOVO여",
-      "sport": "volleyball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "도로공사",
-      "away": "IBK기업",
-      "matchup": "도로공사 vs IBK기업",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0214",
-      "time": "12.26(토) 16:30",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "KT소닉붐",
-      "away": "부산KCC",
-      "matchup": "KT소닉붐 vs 부산KCC",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.46,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.28,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0215",
-      "time": "12.26(토) 16:30",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "win5",
-      "bet_label": "승⑤패",
-      "line": "",
-      "home": "KT소닉붐",
-      "away": "부산KCC",
-      "matchup": "KT소닉붐 vs 부산KCC",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.01,
-        "win_dir": "",
-        "draw": 2.75,
-        "draw_dir": "",
-        "lose": 3.65,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0216",
-      "time": "12.26(토) 16:30",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -3.5",
-      "line": "-3.5",
-      "home": "KT소닉붐",
-      "away": "부산KCC",
-      "matchup": "KT소닉붐 vs 부산KCC",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.75,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.81,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0217",
-      "time": "12.26(토) 16:30",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 177.5",
-      "line": "177.5",
-      "home": "KT소닉붐",
-      "away": "부산KCC",
-      "matchup": "KT소닉붐 vs 부산KCC",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.75,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.81,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0218",
-      "time": "12.26(토) 16:30",
-      "league": "KBL",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "KT소닉붐",
-      "away": "부산KCC",
-      "matchup": "KT소닉붐 vs 부산KCC",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0219",
-      "time": "12.26(토) 17:10",
-      "league": "남농EASL",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "홍콩이스",
-      "away": "타오위파",
-      "matchup": "홍콩이스 vs 타오위파",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.64,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.95,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0220",
-      "time": "12.26(토) 17:10",
-      "league": "남농EASL",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -1.5",
-      "line": "-1.5",
-      "home": "홍콩이스",
-      "away": "타오위파",
-      "matchup": "홍콩이스 vs 타오위파",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.74,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.82,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0221",
-      "time": "12.26(토) 17:10",
-      "league": "남농EASL",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 174.5",
-      "line": "174.5",
-      "home": "홍콩이스",
-      "away": "타오위파",
-      "matchup": "홍콩이스 vs 타오위파",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.76,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0222",
-      "time": "12.26(토) 17:10",
-      "league": "남농EASL",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "홍콩이스",
-      "away": "타오위파",
-      "matchup": "홍콩이스 vs 타오위파",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0223",
-      "time": "12.26(토) 17:40",
-      "league": "A리그",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "웨스원더",
-      "away": "뉴캐제츠",
-      "matchup": "웨스원더 vs 뉴캐제츠",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.58 배 → (변경) 1.65 배 | 무 (기존) 4.20 배 → (변경) 4.10 배 | 패 (기존) 3.75 배 → (변경) 3.50 배",
-      "odds": {
-        "win": 1.65,
-        "win_dir": "up",
-        "draw": 4.1,
-        "draw_dir": "down",
-        "lose": 3.5,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0224",
-      "time": "12.26(토) 17:40",
-      "league": "A리그",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H -1.0",
-      "line": "-1.0",
-      "home": "웨스원더",
-      "away": "뉴캐제츠",
-      "matchup": "웨스원더 vs 뉴캐제츠",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 2.45 배 → (변경) 2.55 배 | 무 (기존) 3.80 배 → (변경) 3.80 배 | 패 (기존) 2.15 배 → (변경) 2.08 배",
-      "odds": {
-        "win": 2.55,
-        "win_dir": "up",
-        "draw": 3.8,
-        "draw_dir": "",
-        "lose": 2.08,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0225",
-      "time": "12.26(토) 17:40",
-      "league": "A리그",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 3.5",
-      "line": "3.5",
-      "home": "웨스원더",
-      "away": "뉴캐제츠",
-      "matchup": "웨스원더 vs 뉴캐제츠",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.87,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.7,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0226",
-      "time": "12.26(토) 17:40",
-      "league": "A리그",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "웨스원더",
-      "away": "뉴캐제츠",
-      "matchup": "웨스원더 vs 뉴캐제츠",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
     {
       "no": "0227",
       "time": "12.26(토) 21:30",
@@ -1506,14 +754,14 @@
       "away": "번리",
       "matchup": "볼턴W vs 번리",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | U (기존) 2.11 배 → (변경) 2.23 배 | O (기존) 1.54 배 → (변경) 1.48 배",
       "odds": {
-        "win": 2.11,
-        "win_dir": "",
+        "win": 2.23,
+        "win_dir": "up",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.54,
-        "lose_dir": ""
+        "lose": 1.48,
+        "lose_dir": "down"
       },
       "status": "경기전"
     },
@@ -1644,14 +892,14 @@
       "away": "리즈U",
       "matchup": "A빌라 vs 리즈U",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 2.02 배 → (변경) 1.98 배 | 무 (기존) 3.30 배 → (변경) 3.25 배 | 패 (기존) 2.95 배 → (변경) 3.10 배",
       "odds": {
-        "win": 2.02,
-        "win_dir": "",
-        "draw": 3.3,
-        "draw_dir": "",
-        "lose": 2.95,
-        "lose_dir": ""
+        "win": 1.98,
+        "win_dir": "down",
+        "draw": 3.25,
+        "draw_dir": "down",
+        "lose": 3.1,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -1667,14 +915,14 @@
       "away": "리즈U",
       "matchup": "A빌라 vs 리즈U",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 3.95 배 → (변경) 3.80 배 | 무 (기존) 3.60 배 → (변경) 3.55 배 | 패 (기존) 1.65 배 → (변경) 1.69 배",
       "odds": {
-        "win": 3.95,
-        "win_dir": "",
-        "draw": 3.6,
-        "draw_dir": "",
-        "lose": 1.65,
-        "lose_dir": ""
+        "win": 3.8,
+        "win_dir": "down",
+        "draw": 3.55,
+        "draw_dir": "down",
+        "lose": 1.69,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -1690,14 +938,14 @@
       "away": "리즈U",
       "matchup": "A빌라 vs 리즈U",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 9.30 배 → (변경) 8.10 배 | 무 (기존) 6.00 배 → (변경) 5.80 배 | 패 (기존) 1.16 배 → (변경) 1.19 배",
       "odds": {
-        "win": 9.3,
-        "win_dir": "",
-        "draw": 6.0,
-        "draw_dir": "",
-        "lose": 1.16,
-        "lose_dir": ""
+        "win": 8.1,
+        "win_dir": "down",
+        "draw": 5.8,
+        "draw_dir": "down",
+        "lose": 1.19,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -1713,14 +961,14 @@
       "away": "리즈U",
       "matchup": "A빌라 vs 리즈U",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | U (기존) 1.81 배 → (변경) 1.88 배 | O (기존) 1.75 배 → (변경) 1.69 배",
       "odds": {
-        "win": 1.81,
-        "win_dir": "",
+        "win": 1.88,
+        "win_dir": "up",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.75,
-        "lose_dir": ""
+        "lose": 1.69,
+        "lose_dir": "down"
       },
       "status": "경기전"
     },
@@ -1851,14 +1099,14 @@
       "away": "밀월",
       "matchup": "카디프C vs 밀월",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 1.99 배 → (변경) 1.91 배 | 무 (기존) 3.80 배 → (변경) 3.80 배 | 패 (기존) 2.70 배 → (변경) 2.85 배",
       "odds": {
-        "win": 1.99,
-        "win_dir": "",
+        "win": 1.91,
+        "win_dir": "down",
         "draw": 3.8,
         "draw_dir": "",
-        "lose": 2.7,
-        "lose_dir": ""
+        "lose": 2.85,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -1874,14 +1122,14 @@
       "away": "밀월",
       "matchup": "카디프C vs 밀월",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 3.60 배 → (변경) 3.35 배 | 무 (기존) 3.90 배 → (변경) 3.90 배 | 패 (기존) 1.66 배 → (변경) 1.72 배",
       "odds": {
-        "win": 3.6,
-        "win_dir": "",
+        "win": 3.35,
+        "win_dir": "down",
         "draw": 3.9,
         "draw_dir": "",
-        "lose": 1.66,
-        "lose_dir": ""
+        "lose": 1.72,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -1897,14 +1145,14 @@
       "away": "밀월",
       "matchup": "카디프C vs 밀월",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | U (기존) 1.61 배 → (변경) 1.66 배 | O (기존) 1.99 배 → (변경) 1.92 배",
       "odds": {
-        "win": 1.61,
-        "win_dir": "",
+        "win": 1.66,
+        "win_dir": "up",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.99,
-        "lose_dir": ""
+        "lose": 1.92,
+        "lose_dir": "down"
       },
       "status": "경기전"
     },
@@ -2242,14 +1490,14 @@
       "away": "더비카운",
       "matchup": "프레스턴 vs 더비카운",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 4.80 배 → (변경) 5.10 배 | 무 (기존) 3.75 배 → (변경) 4.00 배 | 패 (기존) 1.51 배 → (변경) 1.45 배",
       "odds": {
-        "win": 4.8,
-        "win_dir": "",
-        "draw": 3.75,
-        "draw_dir": "",
-        "lose": 1.51,
-        "lose_dir": ""
+        "win": 5.1,
+        "win_dir": "up",
+        "draw": 4.0,
+        "draw_dir": "up",
+        "lose": 1.45,
+        "lose_dir": "down"
       },
       "status": "경기전"
     },
@@ -3208,13 +2456,13 @@
       "away": "리버풀",
       "matchup": "헐시티 vs 리버풀",
       "single_ok": true,
-      "history": "-1차- | U (기존) 1.48 배 → (변경) 1.55 배 | O (기존) 2.23 배 → (변경) 2.09 배",
+      "history": "-1차- | U (기존) 1.48 배 → (변경) 1.55 배 | O (기존) 2.23 배 → (변경) 2.09 배 | | -2차- | U (기존) 1.55 배 → (변경) 1.67 배 | O (기존) 2.09 배 → (변경) 1.91 배",
       "odds": {
-        "win": 1.55,
+        "win": 1.67,
         "win_dir": "up",
         "draw": null,
         "draw_dir": "",
-        "lose": 2.09,
+        "lose": 1.91,
         "lose_dir": "down"
       },
       "status": "경기전"
@@ -3256,11 +2504,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 2.61,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.35,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3271,19 +2519,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H +5.5",
+      "line": "+5.5",
       "home": "워싱위저",
       "away": "포틀트레",
       "matchup": "워싱위저 vs 포틀트레",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.77,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.79,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3294,19 +2542,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 223.5",
+      "line": "223.5",
       "home": "워싱위저",
       "away": "포틀트레",
       "matchup": "워싱위저 vs 포틀트레",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.77,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.79,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3325,11 +2573,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3346,14 +2594,14 @@
       "away": "맨체스C",
       "matchup": "뉴캐슬U vs 맨체스C",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 3.35 배 → (변경) 3.00 배 | 무 (기존) 3.75 배 → (변경) 3.65 배 | 패 (기존) 1.75 배 → (변경) 1.89 배",
       "odds": {
-        "win": 3.35,
-        "win_dir": "",
-        "draw": 3.75,
-        "draw_dir": "",
-        "lose": 1.75,
-        "lose_dir": ""
+        "win": 3.0,
+        "win_dir": "down",
+        "draw": 3.65,
+        "draw_dir": "down",
+        "lose": 1.89,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -3369,14 +2617,14 @@
       "away": "맨체스C",
       "matchup": "뉴캐슬U vs 맨체스C",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 1.89 배 → (변경) 1.75 배 | 무 (기존) 3.65 배 → (변경) 3.75 배 | 패 (기존) 3.00 배 → (변경) 3.35 배",
       "odds": {
-        "win": 1.89,
-        "win_dir": "",
-        "draw": 3.65,
-        "draw_dir": "",
-        "lose": 3.0,
-        "lose_dir": ""
+        "win": 1.75,
+        "win_dir": "down",
+        "draw": 3.75,
+        "draw_dir": "up",
+        "lose": 3.35,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -3392,14 +2640,14 @@
       "away": "맨체스C",
       "matchup": "뉴캐슬U vs 맨체스C",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 1.29 배 → (변경) 1.24 배 | 무 (기존) 5.20 배 → (변경) 5.40 배 | 패 (기존) 5.90 배 → (변경) 6.90 배",
       "odds": {
-        "win": 1.29,
-        "win_dir": "",
-        "draw": 5.2,
-        "draw_dir": "",
-        "lose": 5.9,
-        "lose_dir": ""
+        "win": 1.24,
+        "win_dir": "down",
+        "draw": 5.4,
+        "draw_dir": "up",
+        "lose": 6.9,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -3463,11 +2711,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.36,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 2.58,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3478,19 +2726,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H -5.5",
+      "line": "-5.5",
       "home": "애틀호크",
       "away": "샬럿호네",
       "matchup": "애틀호크 vs 샬럿호네",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.76,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3501,19 +2749,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 215.5",
+      "line": "215.5",
       "home": "애틀호크",
       "away": "샬럿호네",
       "matchup": "애틀호크 vs 샬럿호네",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.76,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3532,11 +2780,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3555,11 +2803,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 2.23,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.48,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3570,19 +2818,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H +3.5",
+      "line": "+3.5",
       "home": "유타재즈",
       "away": "인디페이",
       "matchup": "유타재즈 vs 인디페이",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.76,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3593,19 +2841,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 232.5",
+      "line": "232.5",
       "home": "유타재즈",
       "away": "인디페이",
       "matchup": "유타재즈 vs 인디페이",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.81,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.75,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3624,11 +2872,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3647,11 +2895,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.6,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 2.01,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3662,19 +2910,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H -2.5",
+      "line": "-2.5",
       "home": "브루네츠",
       "away": "뉴올펠리",
       "matchup": "브루네츠 vs 뉴올펠리",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.76,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3685,19 +2933,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 226.5",
+      "line": "226.5",
       "home": "브루네츠",
       "away": "뉴올펠리",
       "matchup": "브루네츠 vs 뉴올펠리",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.76,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3716,11 +2964,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3739,11 +2987,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.52,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 2.15,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3754,19 +3002,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H -3.5",
+      "line": "-3.5",
       "home": "올랜매직",
       "away": "토론랩터",
       "matchup": "올랜매직 vs 토론랩터",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.82,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.74,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3777,19 +3025,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 216.5",
+      "line": "216.5",
       "home": "올랜매직",
       "away": "토론랩터",
       "matchup": "올랜매직 vs 토론랩터",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.77,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.79,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3808,11 +3056,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3831,11 +3079,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 2.19,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.5,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3846,19 +3094,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H +3.5",
+      "line": "+3.5",
       "home": "시카불스",
       "away": "디트피스",
       "matchup": "시카불스 vs 디트피스",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.77,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.79,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3869,19 +3117,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 227.5",
+      "line": "227.5",
       "home": "시카불스",
       "away": "디트피스",
       "matchup": "시카불스 vs 디트피스",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.79,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.77,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3900,11 +3148,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3923,11 +3171,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.47,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 2.26,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3938,19 +3186,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H -3.5",
+      "line": "-3.5",
       "home": "댈러매버",
       "away": "피닉선즈",
       "matchup": "댈러매버 vs 피닉선즈",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.75,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.81,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3961,19 +3209,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 223.5",
+      "line": "223.5",
       "home": "댈러매버",
       "away": "피닉선즈",
       "matchup": "댈러매버 vs 피닉선즈",
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.76,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -3992,11 +3240,11 @@
       "single_ok": false,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -4015,11 +3263,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 3.72,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.17,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -4030,19 +3278,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H +8.5",
+      "line": "+8.5",
       "home": "LA클리퍼",
       "away": "멤피그리",
       "matchup": "LA클리퍼 vs 멤피그리",
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.79,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.77,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -4053,19 +3301,19 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 220.5",
+      "line": "220.5",
       "home": "LA클리퍼",
       "away": "멤피그리",
       "matchup": "LA클리퍼 vs 멤피그리",
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.76,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -4084,11 +3332,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -4565,14 +3813,14 @@
       "away": "요코FC",
       "matchup": "가시마A vs 요코FC",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | U (기존) 1.93 배 → (변경) 2.11 배 | O (기존) 1.65 배 → (변경) 1.54 배",
       "odds": {
-        "win": 1.93,
-        "win_dir": "",
+        "win": 2.11,
+        "win_dir": "up",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.65,
-        "lose_dir": ""
+        "lose": 1.54,
+        "lose_dir": "down"
       },
       "status": "경기전"
     },
@@ -5232,13 +4480,13 @@
       "away": "알와슬",
       "matchup": "S알나스 vs 알와슬",
       "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.32 배 → (변경) 1.50 배 | 무 (기존) 4.65 배 → (변경) 4.20 배 | 패 (기존) 6.10 배 → (변경) 4.30 배 | | -2차- | 승 (기존) 1.50 배 → (변경) 1.54 배 | 무 (기존) 4.20 배 → (변경) 4.10 배 | 패 (기존) 4.30 배 → (변경) 4.10 배",
+      "history": "-1차- | 승 (기존) 1.32 배 → (변경) 1.50 배 | 무 (기존) 4.65 배 → (변경) 4.20 배 | 패 (기존) 6.10 배 → (변경) 4.30 배 | | -2차- | 승 (기존) 1.50 배 → (변경) 1.54 배 | 무 (기존) 4.20 배 → (변경) 4.10 배 | 패 (기존) 4.30 배 → (변경) 4.10 배 | | -3차- | 승 (기존) 1.54 배 → (변경) 1.61 배 | 무 (기존) 4.10 배 → (변경) 4.15 배 | 패 (기존) 4.10 배 → (변경) 3.65 배",
       "odds": {
-        "win": 1.54,
+        "win": 1.61,
         "win_dir": "up",
-        "draw": 4.1,
-        "draw_dir": "down",
-        "lose": 4.1,
+        "draw": 4.15,
+        "draw_dir": "up",
+        "lose": 3.65,
         "lose_dir": "down"
       },
       "status": "경기전"
@@ -5255,13 +4503,13 @@
       "away": "알와슬",
       "matchup": "S알나스 vs 알와슬",
       "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.95 배 → (변경) 2.35 배 | 무 (기존) 3.60 배 → (변경) 3.60 배 | 패 (기존) 2.90 배 → (변경) 2.31 배 | | -2차- | 승 (기존) 2.35 배 → (변경) 2.50 배 | 무 (기존) 3.60 배 → (변경) 3.75 배 | 패 (기존) 2.31 배 → (변경) 2.13 배",
+      "history": "-1차- | 승 (기존) 1.95 배 → (변경) 2.35 배 | 무 (기존) 3.60 배 → (변경) 3.60 배 | 패 (기존) 2.90 배 → (변경) 2.31 배 | | -2차- | 승 (기존) 2.35 배 → (변경) 2.50 배 | 무 (기존) 3.60 배 → (변경) 3.75 배 | 패 (기존) 2.31 배 → (변경) 2.13 배 | | -3차- | 승 (기존) 2.50 배 → (변경) 2.70 배 | 무 (기존) 3.75 배 → (변경) 4.00 배 | 패 (기존) 2.13 배 → (변경) 1.94 배",
       "odds": {
-        "win": 2.5,
+        "win": 2.7,
         "win_dir": "up",
-        "draw": 3.75,
+        "draw": 4.0,
         "draw_dir": "up",
-        "lose": 2.13,
+        "lose": 1.94,
         "lose_dir": "down"
       },
       "status": "경기전"
@@ -5278,13 +4526,13 @@
       "away": "알와슬",
       "matchup": "S알나스 vs 알와슬",
       "single_ok": true,
-      "history": "-1차- | 승 (기존) 3.15 배 → (변경) 4.15 배 | 무 (기존) 4.05 배 → (변경) 4.45 배 | 패 (기존) 1.75 배 → (변경) 1.49 배 | | -2차- | 승 (기존) 4.15 배 → (변경) 4.45 배 | 무 (기존) 4.45 배 → (변경) 4.50 배 | 패 (기존) 1.49 배 → (변경) 1.45 배",
+      "history": "-1차- | 승 (기존) 3.15 배 → (변경) 4.15 배 | 무 (기존) 4.05 배 → (변경) 4.45 배 | 패 (기존) 1.75 배 → (변경) 1.49 배 | | -2차- | 승 (기존) 4.15 배 → (변경) 4.45 배 | 무 (기존) 4.45 배 → (변경) 4.50 배 | 패 (기존) 1.49 배 → (변경) 1.45 배 | | -3차- | 승 (기존) 4.45 배 → (변경) 4.80 배 | 무 (기존) 4.50 배 → (변경) 4.90 배 | 패 (기존) 1.45 배 → (변경) 1.38 배",
       "odds": {
-        "win": 4.45,
+        "win": 4.8,
         "win_dir": "up",
-        "draw": 4.5,
+        "draw": 4.9,
         "draw_dir": "up",
-        "lose": 1.45,
+        "lose": 1.38,
         "lose_dir": "down"
       },
       "status": "경기전"
@@ -5301,13 +4549,13 @@
       "away": "알와슬",
       "matchup": "S알나스 vs 알와슬",
       "single_ok": true,
-      "history": "-1차- | 승 (기존) 5.55 배 → (변경) 5.84 배 | 패 (기존) 1.06 배 → (변경) 1.05 배",
+      "history": "-1차- | 승 (기존) 5.55 배 → (변경) 5.84 배 | 패 (기존) 1.06 배 → (변경) 1.05 배 | | -2차- | 승 (기존) 5.84 배 → (변경) 7.49 배 | 패 (기존) 1.05 배 → (변경) 1.01 배",
       "odds": {
-        "win": 5.84,
+        "win": 7.49,
         "win_dir": "up",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.05,
+        "lose": 1.01,
         "lose_dir": "down"
       },
       "status": "경기전"
@@ -5324,14 +4572,14 @@
       "away": "알와슬",
       "matchup": "S알나스 vs 알와슬",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | U (기존) 1.65 배 → (변경) 1.70 배 | O (기존) 1.93 배 → (변경) 1.87 배",
       "odds": {
-        "win": 1.65,
-        "win_dir": "",
+        "win": 1.7,
+        "win_dir": "up",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.93,
-        "lose_dir": ""
+        "lose": 1.87,
+        "lose_dir": "down"
       },
       "status": "경기전"
     },
