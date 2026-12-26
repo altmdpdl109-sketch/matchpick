@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27 02:28 KST",
+  "updated_at": "2026-12-27 06:03 KST",
   "source": "wisetoto+odds",
   "round": "2026년 153회차",
   "game_year": "2026",
   "game_round": "153",
   "game_info_master_seq": "32316",
-  "total": 170,
+  "total": 152,
   "leagues": {
-    "NBA": 80,
-    "EPL": 26,
+    "NBA": 72,
     "KBL": 20,
+    "EPL": 16,
     "A리그": 12,
     "WKBL": 10,
     "일본FA컵": 8,
@@ -18,10 +18,10 @@
     "KOVO여": 4
   },
   "types": {
-    "normal": 39,
-    "handicap": 47,
-    "total": 39,
-    "sum": 39,
+    "normal": 35,
+    "handicap": 41,
+    "total": 35,
+    "sum": 35,
     "win5": 6
   },
   "hojae": [
@@ -75,7 +75,7 @@
       "time": "2026-12-27 03:40",
       "side": "Memphis Grizzlies",
       "pinn_odd": 1.29,
-      "prob": 75.1,
+      "prob": 75.4,
       "fair_88": 1.17,
       "cutoff": 1.22,
       "note": "배트맨 1.22 이상일 때만 진입 (이하면 패스 · 예상 1.17)"
@@ -603,470 +603,35 @@
       "at": "2026-12-26 14:00 KST"
     },
     {
-      "no": "0300",
-      "league": "EPL",
-      "matchup": "헐시티 vs 리버풀",
-      "diff": "-1차- | 승 (기존) 4.80 배 → (변경) 5.20 배 | 무 (기존) 4.05 배 → (변경) 4.35 배 | 패 (기존) 1.47 배 → (변경) 1.40 배",
-      "at": "2026-12-27 02:28 KST"
-    },
-    {
-      "no": "0301",
-      "league": "EPL",
-      "matchup": "헐시티 vs 리버풀",
-      "diff": "-1차- | 승 (기존) 2.40 배 → (변경) 2.50 배 | 무 (기존) 3.45 배 → (변경) 3.65 배 | 패 (기존) 2.33 배 → (변경) 2.16 배",
-      "at": "2026-12-27 02:28 KST"
-    },
-    {
-      "no": "0302",
-      "league": "EPL",
-      "matchup": "헐시티 vs 리버풀",
-      "diff": "-1차- | 승 (기존) 1.50 배 → (변경) 1.59 배 | 무 (기존) 4.30 배 → (변경) 4.15 배 | 패 (기존) 4.20 배 → (변경) 3.75 배",
-      "at": "2026-12-27 02:28 KST"
-    },
-    {
       "no": "0402",
       "league": "EPL",
       "matchup": "크리스털 vs 아스널",
       "diff": "-1차- | 승 (기존) 5.80 배 → (변경) 6.10 배 | 무 (기존) 4.35 배 → (변경) 4.40 배 | 패 (기존) 1.36 배 → (변경) 1.34 배",
-      "at": "2026-12-27 02:28 KST"
+      "at": "2026-12-27 06:03 KST"
     },
     {
       "no": "0403",
       "league": "EPL",
       "matchup": "크리스털 vs 아스널",
       "diff": "-1차- | 승 (기존) 2.75 배 → (변경) 2.85 배 | 무 (기존) 3.40 배 → (변경) 3.45 배 | 패 (기존) 2.09 배 → (변경) 2.02 배",
-      "at": "2026-12-27 02:28 KST"
+      "at": "2026-12-27 06:03 KST"
     },
     {
       "no": "0404",
       "league": "EPL",
       "matchup": "크리스털 vs 아스널",
       "diff": "-1차- | 승 (기존) 1.64 배 → (변경) 1.69 배 | 무 (기존) 4.00 배 → (변경) 3.95 배 | 패 (기존) 3.60 배 → (변경) 3.45 배",
-      "at": "2026-12-27 02:28 KST"
+      "at": "2026-12-27 06:03 KST"
     },
     {
       "no": "0405",
       "league": "EPL",
       "matchup": "크리스털 vs 아스널",
       "diff": "-1차- | 승 (기존) 1.02 배 → (변경) 1.03 배 | 패 (기존) 6.98 배 → (변경) 6.55 배",
-      "at": "2026-12-27 02:28 KST"
+      "at": "2026-12-27 06:03 KST"
     }
   ],
   "games": [
-    {
-      "no": "0300",
-      "time": "12.27(일) 02:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "헐시티",
-      "away": "리버풀",
-      "matchup": "헐시티 vs 리버풀",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 4.80 배 → (변경) 5.20 배 | 무 (기존) 4.05 배 → (변경) 4.35 배 | 패 (기존) 1.47 배 → (변경) 1.40 배",
-      "odds": {
-        "win": 5.2,
-        "win_dir": "up",
-        "draw": 4.35,
-        "draw_dir": "up",
-        "lose": 1.4,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0301",
-      "time": "12.27(일) 02:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +1.0",
-      "line": "+1.0",
-      "home": "헐시티",
-      "away": "리버풀",
-      "matchup": "헐시티 vs 리버풀",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 2.40 배 → (변경) 2.50 배 | 무 (기존) 3.45 배 → (변경) 3.65 배 | 패 (기존) 2.33 배 → (변경) 2.16 배",
-      "odds": {
-        "win": 2.5,
-        "win_dir": "up",
-        "draw": 3.65,
-        "draw_dir": "up",
-        "lose": 2.16,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0302",
-      "time": "12.27(일) 02:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +2.0",
-      "line": "+2.0",
-      "home": "헐시티",
-      "away": "리버풀",
-      "matchup": "헐시티 vs 리버풀",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.50 배 → (변경) 1.59 배 | 무 (기존) 4.30 배 → (변경) 4.15 배 | 패 (기존) 4.20 배 → (변경) 3.75 배",
-      "odds": {
-        "win": 1.59,
-        "win_dir": "up",
-        "draw": 4.15,
-        "draw_dir": "down",
-        "lose": 3.75,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0303",
-      "time": "12.27(일) 02:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 3.5",
-      "line": "3.5",
-      "home": "헐시티",
-      "away": "리버풀",
-      "matchup": "헐시티 vs 리버풀",
-      "single_ok": true,
-      "history": "-1차- | U (기존) 1.48 배 → (변경) 1.55 배 | O (기존) 2.23 배 → (변경) 2.09 배 | | -2차- | U (기존) 1.55 배 → (변경) 1.67 배 | O (기존) 2.09 배 → (변경) 1.91 배",
-      "odds": {
-        "win": 1.67,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.91,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0304",
-      "time": "12.27(일) 02:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "헐시티",
-      "away": "리버풀",
-      "matchup": "헐시티 vs 리버풀",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0305",
-      "time": "12.27(일) 03:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "워싱위저",
-      "away": "포틀트레",
-      "matchup": "워싱위저 vs 포틀트레",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 2.61,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.35,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0306",
-      "time": "12.27(일) 03:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H +5.5",
-      "line": "+5.5",
-      "home": "워싱위저",
-      "away": "포틀트레",
-      "matchup": "워싱위저 vs 포틀트레",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.77,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.79,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0307",
-      "time": "12.27(일) 03:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 223.5",
-      "line": "223.5",
-      "home": "워싱위저",
-      "away": "포틀트레",
-      "matchup": "워싱위저 vs 포틀트레",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.77,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.79,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0308",
-      "time": "12.27(일) 03:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "워싱위저",
-      "away": "포틀트레",
-      "matchup": "워싱위저 vs 포틀트레",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0309",
-      "time": "12.27(일) 05:00",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "뉴캐슬U",
-      "away": "맨체스C",
-      "matchup": "뉴캐슬U vs 맨체스C",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 3.35 배 → (변경) 3.00 배 | 무 (기존) 3.75 배 → (변경) 3.65 배 | 패 (기존) 1.75 배 → (변경) 1.89 배",
-      "odds": {
-        "win": 3.0,
-        "win_dir": "down",
-        "draw": 3.65,
-        "draw_dir": "down",
-        "lose": 1.89,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0310",
-      "time": "12.27(일) 05:00",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +1.0",
-      "line": "+1.0",
-      "home": "뉴캐슬U",
-      "away": "맨체스C",
-      "matchup": "뉴캐슬U vs 맨체스C",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.89 배 → (변경) 1.75 배 | 무 (기존) 3.65 배 → (변경) 3.75 배 | 패 (기존) 3.00 배 → (변경) 3.35 배",
-      "odds": {
-        "win": 1.75,
-        "win_dir": "down",
-        "draw": 3.75,
-        "draw_dir": "up",
-        "lose": 3.35,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0311",
-      "time": "12.27(일) 05:00",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +2.0",
-      "line": "+2.0",
-      "home": "뉴캐슬U",
-      "away": "맨체스C",
-      "matchup": "뉴캐슬U vs 맨체스C",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 1.29 배 → (변경) 1.24 배 | 무 (기존) 5.20 배 → (변경) 5.40 배 | 패 (기존) 5.90 배 → (변경) 6.90 배",
-      "odds": {
-        "win": 1.24,
-        "win_dir": "down",
-        "draw": 5.4,
-        "draw_dir": "up",
-        "lose": 6.9,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0312",
-      "time": "12.27(일) 05:00",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 3.5",
-      "line": "3.5",
-      "home": "뉴캐슬U",
-      "away": "맨체스C",
-      "matchup": "뉴캐슬U vs 맨체스C",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.52,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.15,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0313",
-      "time": "12.27(일) 05:00",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "뉴캐슬U",
-      "away": "맨체스C",
-      "matchup": "뉴캐슬U vs 맨체스C",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0314",
-      "time": "12.27(일) 05:30",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "애틀호크",
-      "away": "샬럿호네",
-      "matchup": "애틀호크 vs 샬럿호네",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.36,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.58,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0315",
-      "time": "12.27(일) 05:30",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -5.5",
-      "line": "-5.5",
-      "home": "애틀호크",
-      "away": "샬럿호네",
-      "matchup": "애틀호크 vs 샬럿호네",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.76,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0316",
-      "time": "12.27(일) 05:30",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 215.5",
-      "line": "215.5",
-      "home": "애틀호크",
-      "away": "샬럿호네",
-      "matchup": "애틀호크 vs 샬럿호네",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.76,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0317",
-      "time": "12.27(일) 05:30",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "애틀호크",
-      "away": "샬럿호네",
-      "matchup": "애틀호크 vs 샬럿호네",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
     {
       "no": "0318",
       "time": "12.27(일) 07:00",
