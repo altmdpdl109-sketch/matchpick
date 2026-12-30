@@ -1,13 +1,12 @@
 {
-  "updated_at": "2026-12-31 02:14 KST",
+  "updated_at": "2026-12-31 07:53 KST",
   "source": "wisetoto+odds",
   "round": "2026년 155회차",
   "game_year": "2026",
   "game_round": "155",
   "game_info_master_seq": "32358",
-  "total": 76,
+  "total": 41,
   "leagues": {
-    "EPL": 35,
     "NBA": 24,
     "KBL": 5,
     "A리그": 4,
@@ -15,10 +14,10 @@
     "KOVO여": 4
   },
   "types": {
-    "normal": 17,
-    "handicap": 24,
-    "total": 17,
-    "sum": 17,
+    "normal": 10,
+    "handicap": 10,
+    "total": 10,
+    "sum": 10,
     "win5": 1
   },
   "hojae": [
@@ -50,10 +49,10 @@
       "time": "2026-12-31 01:10",
       "side": "Boston Celtics",
       "pinn_odd": 1.18,
-      "prob": 81.8,
-      "fair_88": 1.08,
-      "cutoff": 1.13,
-      "note": "배트맨 1.13 이상일 때만 진입 (이하면 패스 · 예상 1.08)"
+      "prob": 82.7,
+      "fair_88": 1.06,
+      "cutoff": 1.11,
+      "note": "배트맨 1.11 이상일 때만 진입 (이하면 패스 · 예상 1.06)"
     },
     {
       "league": "리그1",
@@ -72,10 +71,10 @@
       "time": "2027-01-02 15:00",
       "side": "Arsenal",
       "pinn_odd": 1.19,
-      "prob": 79.4,
-      "fair_88": 1.11,
-      "cutoff": 1.16,
-      "note": "배트맨 1.16 이상일 때만 진입 (이하면 패스 · 예상 1.11)"
+      "prob": 80.6,
+      "fair_88": 1.09,
+      "cutoff": 1.14,
+      "note": "배트맨 1.14 이상일 때만 진입 (이하면 패스 · 예상 1.09)"
     }
   ],
   "hojae_pm": [
@@ -86,6 +85,39 @@
       "bet_label": "일반",
       "matchup": "센트매리 vs 멜버시티",
       "pick": "패 (1.58)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    },
+    {
+      "no": "0697",
+      "league": "KBL",
+      "time": "12.31(목) 19:00",
+      "bet_label": "일반",
+      "matchup": "KT소닉붐 vs 고양소노",
+      "pick": "승 (1.65)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    },
+    {
+      "no": "0702",
+      "league": "KOVO남",
+      "time": "12.31(목) 19:00",
+      "bet_label": "일반",
+      "matchup": "우리카드 vs 현대캐피",
+      "pick": "패 (1.65)",
+      "score": 35,
+      "reason": "안정 구간 · 한경기",
+      "single_ok": true
+    },
+    {
+      "no": "0706",
+      "league": "KOVO여",
+      "time": "12.31(목) 19:00",
+      "bet_label": "일반",
+      "matchup": "현대건설 vs 도로공사",
+      "pick": "패 (1.30)",
       "score": 35,
       "reason": "안정 구간 · 한경기",
       "single_ok": true
@@ -408,6 +440,90 @@
   "injuries": [],
   "changes": [
     {
+      "no": "0671",
+      "league": "NBA",
+      "matchup": "디트피스 vs 뉴올펠리",
+      "diff": "기준 221.5→217.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0675",
+      "league": "NBA",
+      "matchup": "토론랩터 vs 워싱위저",
+      "diff": "기준 221.5→219.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0677",
+      "league": "NBA",
+      "matchup": "시카불스 vs 보스셀틱",
+      "diff": "승 5.55→4.85 · 패 1.06→1.09",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0689",
+      "league": "NBA",
+      "matchup": "골든워리 vs 휴스로케",
+      "diff": "승 3.15→2.30 · 패 1.24→1.45",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0690",
+      "league": "NBA",
+      "matchup": "골든워리 vs 휴스로케",
+      "diff": "승 1.74→1.84 · 패 1.82→1.72 · 기준 +7.5→+3.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0691",
+      "league": "NBA",
+      "matchup": "골든워리 vs 휴스로케",
+      "diff": "기준 219.5→220.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0699",
+      "league": "KBL",
+      "matchup": "KT소닉붐 vs 고양소노",
+      "diff": "기준 0.0→-1.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0700",
+      "league": "KBL",
+      "matchup": "KT소닉붐 vs 고양소노",
+      "diff": "기준 0.0→171.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0703",
+      "league": "KOVO남",
+      "matchup": "우리카드 vs 현대캐피",
+      "diff": "기준 0.0→+1.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0704",
+      "league": "KOVO남",
+      "matchup": "우리카드 vs 현대캐피",
+      "diff": "기준 0.0→186.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0707",
+      "league": "KOVO여",
+      "matchup": "현대건설 vs 도로공사",
+      "diff": "기준 0.0→+1.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
+      "no": "0708",
+      "league": "KOVO여",
+      "matchup": "현대건설 vs 도로공사",
+      "diff": "기준 0.0→178.5",
+      "at": "2026-12-31 07:53 KST"
+    },
+    {
       "no": "0642",
       "league": "EPL",
       "matchup": "크리스털 vs 본머스",
@@ -604,903 +720,14 @@
       "at": "2026-12-30 10:48 KST"
     },
     {
-      "no": "0615",
-      "league": "KBL",
-      "matchup": "울산모비 vs 한국가스",
-      "diff": "기준 0.0→165.5",
-      "at": "2026-12-30 10:48 KST"
-    },
-    {
-      "no": "0619",
-      "league": "WKBL",
-      "matchup": "BNK썸 vs 신한은행",
-      "diff": "기준 0.0→+1.5",
-      "at": "2026-12-30 10:48 KST"
-    },
-    {
-      "no": "0620",
-      "league": "WKBL",
-      "matchup": "BNK썸 vs 신한은행",
-      "diff": "기준 0.0→135.5",
-      "at": "2026-12-30 10:48 KST"
-    },
-    {
-      "no": "0623",
-      "league": "KOVO남",
-      "matchup": "한국전력 vs OK저축",
-      "diff": "기준 0.0→-1.5",
-      "at": "2026-12-30 10:48 KST"
-    },
-    {
-      "no": "0624",
-      "league": "KOVO남",
-      "matchup": "한국전력 vs OK저축",
-      "diff": "기준 0.0→184.5",
-      "at": "2026-12-30 10:48 KST"
-    },
-    {
-      "no": "0627",
-      "league": "KOVO여",
-      "matchup": "IBK기업 vs 대전정관",
-      "diff": "기준 0.0→-1.5",
-      "at": "2026-12-30 10:48 KST"
-    },
-    {
-      "no": "0628",
-      "league": "KOVO여",
-      "matchup": "IBK기업 vs 대전정관",
-      "diff": "기준 0.0→181.5",
-      "at": "2026-12-30 10:48 KST"
-    },
-    {
-      "no": "0597",
-      "league": "NBA",
-      "matchup": "포틀트레 vs 브루네츠",
-      "diff": "기준 -6.5→-7.5",
-      "at": "2026-12-30 05:55 KST"
-    },
-    {
-      "no": "0516",
-      "league": "EPL",
-      "matchup": "토트넘 vs 브라이턴",
-      "diff": "승 2.55→2.85 · 무 3.40→3.35 · 패 2.22→2.05",
-      "at": "2026-12-29 22:21 KST"
-    },
-    {
-      "no": "0517",
-      "league": "EPL",
-      "matchup": "토트넘 vs 브라이턴",
-      "diff": "승 1.53→1.62 · 무 3.90→3.70 · 패 4.40→4.00",
-      "at": "2026-12-29 22:21 KST"
-    },
-    {
-      "no": "0518",
-      "league": "EPL",
-      "matchup": "토트넘 vs 브라이턴",
-      "diff": "승 1.12→1.16 · 무 6.70→6.10 · 패 10.50→9.10",
-      "at": "2026-12-29 22:21 KST"
-    },
-    {
-      "no": "0519",
-      "league": "EPL",
-      "matchup": "토트넘 vs 브라이턴",
-      "diff": "승 1.99→1.96 · 패 1.61→1.63",
-      "at": "2026-12-29 22:21 KST"
-    },
-    {
       "no": "0669",
       "league": "NBA",
       "matchup": "디트피스 vs 뉴올펠리",
       "diff": "-1차- | 승 (기존) 1.12 배 → (변경) 1.15 배 | 패 (기존) 4.33 배 → (변경) 3.94 배",
-      "at": "2026-12-31 02:14 KST"
+      "at": "2026-12-31 07:53 KST"
     }
   ],
   "games": [
-    {
-      "no": "0634",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "코번트리",
-      "away": "브렌트퍼",
-      "matchup": "코번트리 vs 브렌트퍼",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 3.8,
-        "win_dir": "",
-        "draw": 3.75,
-        "draw_dir": "",
-        "lose": 1.65,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0635",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +1.0",
-      "line": "+1.0",
-      "home": "코번트리",
-      "away": "브렌트퍼",
-      "matchup": "코번트리 vs 브렌트퍼",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.03,
-        "win_dir": "",
-        "draw": 3.5,
-        "draw_dir": "",
-        "lose": 2.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0636",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +2.0",
-      "line": "+2.0",
-      "home": "코번트리",
-      "away": "브렌트퍼",
-      "matchup": "코번트리 vs 브렌트퍼",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.35,
-        "win_dir": "",
-        "draw": 4.75,
-        "draw_dir": "",
-        "lose": 5.4,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0637",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 2.5",
-      "line": "2.5",
-      "home": "코번트리",
-      "away": "브렌트퍼",
-      "matchup": "코번트리 vs 브렌트퍼",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.19,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.5,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0638",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "코번트리",
-      "away": "브렌트퍼",
-      "matchup": "코번트리 vs 브렌트퍼",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0639",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "크리스털",
-      "away": "본머스",
-      "matchup": "크리스털 vs 본머스",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 3.15,
-        "win_dir": "",
-        "draw": 3.55,
-        "draw_dir": "",
-        "lose": 1.86,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0640",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +1.0",
-      "line": "+1.0",
-      "home": "크리스털",
-      "away": "본머스",
-      "matchup": "크리스털 vs 본머스",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.79,
-        "win_dir": "",
-        "draw": 3.6,
-        "draw_dir": "",
-        "lose": 3.35,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0641",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +2.0",
-      "line": "+2.0",
-      "home": "크리스털",
-      "away": "본머스",
-      "matchup": "크리스털 vs 본머스",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.23,
-        "win_dir": "",
-        "draw": 5.5,
-        "draw_dir": "",
-        "lose": 7.1,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0642",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 2.5",
-      "line": "2.5",
-      "home": "크리스털",
-      "away": "본머스",
-      "matchup": "크리스털 vs 본머스",
-      "single_ok": true,
-      "history": "-1차- | U (기존) 2.11 배 → (변경) 1.99 배 | O (기존) 1.54 배 → (변경) 1.61 배",
-      "odds": {
-        "win": 1.99,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.61,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0643",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "크리스털",
-      "away": "본머스",
-      "matchup": "크리스털 vs 본머스",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0644",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "풀럼",
-      "away": "아스널",
-      "matchup": "풀럼 vs 아스널",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 5.3,
-        "win_dir": "",
-        "draw": 3.95,
-        "draw_dir": "",
-        "lose": 1.44,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0645",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +1.0",
-      "line": "+1.0",
-      "home": "풀럼",
-      "away": "아스널",
-      "matchup": "풀럼 vs 아스널",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.5,
-        "win_dir": "",
-        "draw": 3.25,
-        "draw_dir": "",
-        "lose": 2.33,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0646",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +2.0",
-      "line": "+2.0",
-      "home": "풀럼",
-      "away": "아스널",
-      "matchup": "풀럼 vs 아스널",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.5,
-        "win_dir": "",
-        "draw": 4.2,
-        "draw_dir": "",
-        "lose": 4.3,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0647",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 2.5",
-      "line": "2.5",
-      "home": "풀럼",
-      "away": "아스널",
-      "matchup": "풀럼 vs 아스널",
-      "single_ok": true,
-      "history": "-1차- | U (기존) 1.98 배 → (변경) 1.88 배 | O (기존) 1.62 배 → (변경) 1.69 배",
-      "odds": {
-        "win": 1.88,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.69,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0648",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "풀럼",
-      "away": "아스널",
-      "matchup": "풀럼 vs 아스널",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.81,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.79,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0649",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "맨체스U",
-      "away": "선덜랜드",
-      "matchup": "맨체스U vs 선덜랜드",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.5,
-        "win_dir": "",
-        "draw": 3.9,
-        "draw_dir": "",
-        "lose": 4.7,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0650",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H -1.0",
-      "line": "-1.0",
-      "home": "맨체스U",
-      "away": "선덜랜드",
-      "matchup": "맨체스U vs 선덜랜드",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.45,
-        "win_dir": "",
-        "draw": 3.35,
-        "draw_dir": "",
-        "lose": 2.33,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0651",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H -2.0",
-      "line": "-2.0",
-      "home": "맨체스U",
-      "away": "선덜랜드",
-      "matchup": "맨체스U vs 선덜랜드",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 4.5,
-        "win_dir": "",
-        "draw": 4.35,
-        "draw_dir": "",
-        "lose": 1.46,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0652",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 2.5",
-      "line": "2.5",
-      "home": "맨체스U",
-      "away": "선덜랜드",
-      "matchup": "맨체스U vs 선덜랜드",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.09,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.55,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0653",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "맨체스U",
-      "away": "선덜랜드",
-      "matchup": "맨체스U vs 선덜랜드",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0654",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "뉴캐슬U",
-      "away": "노팅엄F",
-      "matchup": "뉴캐슬U vs 노팅엄F",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.94,
-        "win_dir": "",
-        "draw": 3.4,
-        "draw_dir": "",
-        "lose": 3.05,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0655",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H -1.0",
-      "line": "-1.0",
-      "home": "뉴캐슬U",
-      "away": "노팅엄F",
-      "matchup": "뉴캐슬U vs 노팅엄F",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 3.75,
-        "win_dir": "",
-        "draw": 3.55,
-        "draw_dir": "",
-        "lose": 1.7,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0656",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H -2.0",
-      "line": "-2.0",
-      "home": "뉴캐슬U",
-      "away": "노팅엄F",
-      "matchup": "뉴캐슬U vs 노팅엄F",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 8.3,
-        "win_dir": "",
-        "draw": 5.7,
-        "draw_dir": "",
-        "lose": 1.19,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0657",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 2.5",
-      "line": "2.5",
-      "home": "뉴캐슬U",
-      "away": "노팅엄F",
-      "matchup": "뉴캐슬U vs 노팅엄F",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.87,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.7,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0658",
-      "time": "12.31(목) 04:30",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "뉴캐슬U",
-      "away": "노팅엄F",
-      "matchup": "뉴캐슬U vs 노팅엄F",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.81,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.79,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0659",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "A빌라",
-      "away": "리버풀",
-      "matchup": "A빌라 vs 리버풀",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.35,
-        "win_dir": "",
-        "draw": 3.7,
-        "draw_dir": "",
-        "lose": 2.27,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0660",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +1.0",
-      "line": "+1.0",
-      "home": "A빌라",
-      "away": "리버풀",
-      "matchup": "A빌라 vs 리버풀",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.51,
-        "win_dir": "",
-        "draw": 4.2,
-        "draw_dir": "",
-        "lose": 4.25,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0661",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +2.0",
-      "line": "+2.0",
-      "home": "A빌라",
-      "away": "리버풀",
-      "matchup": "A빌라 vs 리버풀",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.14,
-        "win_dir": "",
-        "draw": 6.7,
-        "draw_dir": "",
-        "lose": 9.1,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0662",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 3.5",
-      "line": "3.5",
-      "home": "A빌라",
-      "away": "리버풀",
-      "matchup": "A빌라 vs 리버풀",
-      "single_ok": true,
-      "history": "-1차- | U (기존) 1.63 배 → (변경) 1.73 배 | O (기존) 1.96 배 → (변경) 1.83 배",
-      "odds": {
-        "win": 1.73,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.83,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0663",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "A빌라",
-      "away": "리버풀",
-      "matchup": "A빌라 vs 리버풀",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0664",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "입스위치",
-      "away": "첼시",
-      "matchup": "입스위치 vs 첼시",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 4.4,
-        "win_dir": "",
-        "draw": 3.9,
-        "draw_dir": "",
-        "lose": 1.53,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0665",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +1.0",
-      "line": "+1.0",
-      "home": "입스위치",
-      "away": "첼시",
-      "matchup": "입스위치 vs 첼시",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.24,
-        "win_dir": "",
-        "draw": 3.45,
-        "draw_dir": "",
-        "lose": 2.5,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0666",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "handicap",
-      "bet_label": "H +2.0",
-      "line": "+2.0",
-      "home": "입스위치",
-      "away": "첼시",
-      "matchup": "입스위치 vs 첼시",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.43,
-        "win_dir": "",
-        "draw": 4.5,
-        "draw_dir": "",
-        "lose": 4.65,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0667",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "total",
-      "bet_label": "U 2.5",
-      "line": "2.5",
-      "home": "입스위치",
-      "away": "첼시",
-      "matchup": "입스위치 vs 첼시",
-      "single_ok": true,
-      "history": "-1차- | U (기존) 2.19 배 → (변경) 2.09 배 | O (기존) 1.50 배 → (변경) 1.55 배 | | -2차- | U (기존) 2.09 배 → (변경) 1.99 배 | O (기존) 1.55 배 → (변경) 1.61 배",
-      "odds": {
-        "win": 1.99,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.61,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0668",
-      "time": "12.31(목) 05:15",
-      "league": "EPL",
-      "sport": "soccer",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "입스위치",
-      "away": "첼시",
-      "matchup": "입스위치 vs 첼시",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
     {
       "no": "0669",
       "time": "12.31(목) 09:00",
@@ -1553,13 +780,13 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 221.5",
-      "line": "221.5",
+      "bet_label": "U 217.5",
+      "line": "217.5",
       "home": "디트피스",
       "away": "뉴올펠리",
       "matchup": "디트피스 vs 뉴올펠리",
       "single_ok": false,
-      "history": "",
+      "history": "-1차- | U/O (기존) U 221.5 → (변경) U 217.5",
       "odds": {
         "win": 1.8,
         "win_dir": "",
@@ -1645,13 +872,13 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 221.5",
-      "line": "221.5",
+      "bet_label": "U 219.5",
+      "line": "219.5",
       "home": "토론랩터",
       "away": "워싱위저",
       "matchup": "토론랩터 vs 워싱위저",
       "single_ok": false,
-      "history": "",
+      "history": "-1차- | U/O (기존) U 221.5 → (변경) U 219.5",
       "odds": {
         "win": 1.78,
         "win_dir": "",
@@ -1697,14 +924,14 @@
       "away": "보스셀틱",
       "matchup": "시카불스 vs 보스셀틱",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 5.55 배 → (변경) 4.85 배 | 패 (기존) 1.06 배 → (변경) 1.09 배",
       "odds": {
-        "win": 5.55,
-        "win_dir": "",
+        "win": 4.85,
+        "win_dir": "down",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.06,
-        "lose_dir": ""
+        "lose": 1.09,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -1973,14 +1200,14 @@
       "away": "휴스로케",
       "matchup": "골든워리 vs 휴스로케",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 승 (기존) 3.15 배 → (변경) 2.30 배 | 패 (기존) 1.24 배 → (변경) 1.45 배",
       "odds": {
-        "win": 3.15,
-        "win_dir": "",
+        "win": 2.3,
+        "win_dir": "down",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.24,
-        "lose_dir": ""
+        "lose": 1.45,
+        "lose_dir": "up"
       },
       "status": "경기전"
     },
@@ -1990,20 +1217,20 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H +7.5",
-      "line": "+7.5",
+      "bet_label": "H +3.5",
+      "line": "+3.5",
       "home": "골든워리",
       "away": "휴스로케",
       "matchup": "골든워리 vs 휴스로케",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | 핸디 (기존) H +7.5 → (변경) H +3.5 | 승 (기존) 1.74 배 → (변경) 1.84 배 | 패 (기존) 1.82 배 → (변경) 1.72 배",
       "odds": {
-        "win": 1.74,
-        "win_dir": "",
+        "win": 1.84,
+        "win_dir": "up",
         "draw": null,
         "draw_dir": "",
-        "lose": 1.82,
-        "lose_dir": ""
+        "lose": 1.72,
+        "lose_dir": "down"
       },
       "status": "경기전"
     },
@@ -2013,13 +1240,13 @@
       "league": "NBA",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 219.5",
-      "line": "219.5",
+      "bet_label": "U 220.5",
+      "line": "220.5",
       "home": "골든워리",
       "away": "휴스로케",
       "matchup": "골든워리 vs 휴스로케",
       "single_ok": true,
-      "history": "",
+      "history": "-1차- | U/O (기존) U 219.5 → (변경) U 220.5",
       "odds": {
         "win": 1.79,
         "win_dir": "",
@@ -2159,11 +1386,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.65,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.93,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2182,11 +1409,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 2.3,
         "win_dir": "",
-        "draw": null,
+        "draw": 2.9,
         "draw_dir": "",
-        "lose": null,
+        "lose": 2.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2197,19 +1424,19 @@
       "league": "KBL",
       "sport": "basketball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H -1.5",
+      "line": "-1.5",
       "home": "KT소닉붐",
       "away": "고양소노",
       "matchup": "KT소닉붐 vs 고양소노",
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.75,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.81,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2220,19 +1447,19 @@
       "league": "KBL",
       "sport": "basketball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 171.5",
+      "line": "171.5",
       "home": "KT소닉붐",
       "away": "고양소노",
       "matchup": "KT소닉붐 vs 고양소노",
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.79,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.77,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2251,11 +1478,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2274,11 +1501,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.93,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.65,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2289,19 +1516,19 @@
       "league": "KOVO남",
       "sport": "volleyball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H +1.5",
+      "line": "+1.5",
       "home": "우리카드",
       "away": "현대캐피",
       "matchup": "우리카드 vs 현대캐피",
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.43,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 2.36,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2312,19 +1539,19 @@
       "league": "KOVO남",
       "sport": "volleyball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 186.5",
+      "line": "186.5",
       "home": "우리카드",
       "away": "현대캐피",
       "matchup": "우리카드 vs 현대캐피",
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.78,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.78,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2343,11 +1570,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2366,11 +1593,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 2.82,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.3,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2381,19 +1608,19 @@
       "league": "KOVO여",
       "sport": "volleyball",
       "bet_type": "handicap",
-      "bet_label": "H 0.0",
-      "line": "0.0",
+      "bet_label": "H +1.5",
+      "line": "+1.5",
       "home": "현대건설",
       "away": "도로공사",
       "matchup": "현대건설 vs 도로공사",
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.92,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.66,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2404,19 +1631,19 @@
       "league": "KOVO여",
       "sport": "volleyball",
       "bet_type": "total",
-      "bet_label": "U 0.0",
-      "line": "0.0",
+      "bet_label": "U 178.5",
+      "line": "178.5",
       "home": "현대건설",
       "away": "도로공사",
       "matchup": "현대건설 vs 도로공사",
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.78,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.78,
         "lose_dir": ""
       },
       "status": "경기전"
@@ -2435,11 +1662,11 @@
       "single_ok": true,
       "history": "",
       "odds": {
-        "win": null,
+        "win": 1.8,
         "win_dir": "",
         "draw": null,
         "draw_dir": "",
-        "lose": null,
+        "lose": 1.8,
         "lose_dir": ""
       },
       "status": "경기전"
