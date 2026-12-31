@@ -1,23 +1,22 @@
 {
-  "updated_at": "2026-12-31 07:53 KST",
+  "updated_at": "2026-12-31 12:29 KST",
   "source": "wisetoto+odds",
   "round": "2026년 155회차",
   "game_year": "2026",
   "game_round": "155",
   "game_info_master_seq": "32358",
-  "total": 41,
+  "total": 17,
   "leagues": {
-    "NBA": 24,
     "KBL": 5,
     "A리그": 4,
     "KOVO남": 4,
     "KOVO여": 4
   },
   "types": {
-    "normal": 10,
-    "handicap": 10,
-    "total": 10,
-    "sum": 10,
+    "normal": 4,
+    "handicap": 4,
+    "total": 4,
+    "sum": 4,
     "win5": 1
   },
   "hojae": [
@@ -28,6 +27,17 @@
       "side": "Real Madrid",
       "pinn_odd": 1.06,
       "prob": 90.2,
+      "fair_88": 0.98,
+      "cutoff": 1.03,
+      "note": "배트맨 1.03 이상일 때만 진입 (이하면 패스 · 예상 0.98)"
+    },
+    {
+      "league": "NBA",
+      "matchup": "Chicago Bulls vs Boston Celtics",
+      "time": "2026-12-31 01:11",
+      "side": "Boston Celtics",
+      "pinn_odd": 1.06,
+      "prob": 89.9,
       "fair_88": 0.98,
       "cutoff": 1.03,
       "note": "배트맨 1.03 이상일 때만 진입 (이하면 패스 · 예상 0.98)"
@@ -45,14 +55,14 @@
     },
     {
       "league": "NBA",
-      "matchup": "Chicago Bulls vs Boston Celtics",
-      "time": "2026-12-31 01:10",
-      "side": "Boston Celtics",
-      "pinn_odd": 1.18,
-      "prob": 82.7,
-      "fair_88": 1.06,
-      "cutoff": 1.11,
-      "note": "배트맨 1.11 이상일 때만 진입 (이하면 패스 · 예상 1.06)"
+      "matchup": "Utah Jazz vs New York Knicks",
+      "time": "2026-12-31 02:12",
+      "side": "New York Knicks",
+      "pinn_odd": 1.15,
+      "prob": 84.9,
+      "fair_88": 1.04,
+      "cutoff": 1.09,
+      "note": "배트맨 1.09 이상일 때만 진입 (이하면 패스 · 예상 1.04)"
     },
     {
       "league": "리그1",
@@ -61,17 +71,6 @@
       "side": "Paris Saint Germain",
       "pinn_odd": 1.17,
       "prob": 80.8,
-      "fair_88": 1.09,
-      "cutoff": 1.14,
-      "note": "배트맨 1.14 이상일 때만 진입 (이하면 패스 · 예상 1.09)"
-    },
-    {
-      "league": "EPL",
-      "matchup": "Arsenal vs Ipswich Town",
-      "time": "2027-01-02 15:00",
-      "side": "Arsenal",
-      "pinn_odd": 1.19,
-      "prob": 80.6,
       "fair_88": 1.09,
       "cutoff": 1.14,
       "note": "배트맨 1.14 이상일 때만 진입 (이하면 패스 · 예상 1.09)"
@@ -124,6 +123,69 @@
     }
   ],
   "alerts": [
+    {
+      "at": "12.31 11:20",
+      "level": "normal",
+      "title": "[농구 · B등급(참고)] Atlanta Hawks vs Milwaukee Bucks",
+      "detail": "NBA · 시작 01/01 05:10 | 언더/오버(229) 오버 | 1.98→1.884 (-4.8%) | 배트맨 1.79 이상일 때만 진입 (이하면 패스 · 예상 1.66)"
+    },
+    {
+      "at": "12.31 10:40",
+      "level": "featured",
+      "title": "[농구 · A등급(유망)] Charlotte Hornets vs San Antonio Spurs",
+      "detail": "NBA · 시작 01/01 03:10 | 언더/오버(208) 언더 | 2.07→1.952 (-5.7%) | 배트맨 1.85 이상일 때만 진입 (이하면 패스 · 예상 1.72)"
+    },
+    {
+      "at": "12.31 08:20",
+      "level": "normal",
+      "title": "[농구 · B등급(참고)] Toronto Raptors vs Washington Wizards",
+      "detail": "NBA · 시작 12/31 09:40 | 언더/오버(220) 오버 | 2.21→2.1 (-5.0%) | 배트맨 219.5 (현재 1.78) vs 피나클 220.0 (차이 0.5점) · 컷오프 1.99 → 패스 권장",
+      "betman": {
+        "game_no": "0675",
+        "source": "matchpick_json",
+        "line": 219.5,
+        "pinn_line": 220.0,
+        "line_diff": 0.5,
+        "line_warn": false,
+        "odds": 1.78,
+        "cutoff": 1.99,
+        "verdict": "패스 권장"
+      }
+    },
+    {
+      "at": "12.31 08:00",
+      "level": "featured",
+      "title": "[농구 · S등급(최상급)] Toronto Raptors vs Washington Wizards",
+      "detail": "NBA · 시작 12/31 09:40 | 승무패/승패 원정(Washington Wizards) | 3.64→3.37 (-7.4%) | 배트맨 현재 3.44 / 컷오프 3.20 → 진입 가능",
+      "betman": {
+        "game_no": "0673",
+        "source": "matchpick_json",
+        "line": null,
+        "pinn_line": null,
+        "line_diff": null,
+        "line_warn": false,
+        "odds": 3.44,
+        "cutoff": 3.2,
+        "verdict": "진입 가능"
+      }
+    },
+    {
+      "at": "12.31 08:00",
+      "level": "featured",
+      "title": "[농구 · S등급(최상급)] Toronto Raptors vs Washington Wizards",
+      "detail": "NBA · 시작 12/31 09:40 | 핸디캡(5.5) 원정 | 2.47→2.26 (-8.5%) | 배트맨 -8.5 (현재 1.72) vs 피나클 -5.5 (차이 3.0점) ⚠️ 기준점 차이 · 컷오프 2.15 → 패스 권장",
+      "betman": {
+        "game_no": "0674",
+        "source": "matchpick_json",
+        "line": -8.5,
+        "pinn_line": -5.5,
+        "line_diff": 3.0,
+        "line_warn": true,
+        "odds": 1.72,
+        "cutoff": 2.15,
+        "verdict": "패스 권장"
+      }
+    },
     {
       "at": "12.30 22:00",
       "level": "featured",
@@ -372,69 +434,6 @@
         "cutoff": 2.78,
         "verdict": "진입 가능"
       }
-    },
-    {
-      "at": "12.30 15:00",
-      "level": "featured",
-      "title": "2폴 추천 조합 후보 [C등급] (합산 4.81배+)",
-      "detail": "① 뉴캐슬 (Newcastle United) vs 노팅엄 (Nottingham Forest) (핸디캡(-1) 홈 / -5.7%) | ② Utah Jazz vs New York Knicks (핸디캡(-5) 원정 / -5.1%) | 등급 근거: 평균 -5.4% · ② 기준점 차이 · 합산 4.81배"
-    },
-    {
-      "at": "12.30 12:00",
-      "level": "normal",
-      "title": "[농구 · B등급(참고)] Portland Trail Blazers vs Brooklyn Nets",
-      "detail": "NBA · 시작 12/30 12:10 | 핸디캡(-12) 홈 | 2.41→2.29 (-5.0%) | 배트맨 -8.5 (현재 1.73) vs 피나클 -12.0 (차이 3.5점) ⚠️ 기준점 차이 · 컷오프 2.18 → 패스 권장",
-      "betman": {
-        "game_no": "0597",
-        "source": "matchpick_json",
-        "line": -8.5,
-        "pinn_line": -12.0,
-        "line_diff": 3.5,
-        "line_warn": true,
-        "odds": 1.73,
-        "cutoff": 2.18,
-        "verdict": "패스 권장"
-      }
-    },
-    {
-      "at": "12.30 11:40",
-      "level": "normal",
-      "title": "[농구 · B등급(참고)] Sacramento Kings vs Philadelphia 76ers",
-      "detail": "NBA · 시작 12/30 12:10 | 언더/오버(227.5) 오버 | 1.9→1.806 (-5.0%) | 배트맨 기준점 일치 (227.5) · 현재 1.80 / 컷오프 1.72 → 진입 가능",
-      "betman": {
-        "game_no": "0602",
-        "source": "matchpick_json",
-        "line": 227.5,
-        "pinn_line": 227.5,
-        "line_diff": 0.0,
-        "line_warn": false,
-        "odds": 1.8,
-        "cutoff": 1.72,
-        "verdict": "진입 가능"
-      }
-    },
-    {
-      "at": "12.30 11:40",
-      "level": "featured",
-      "title": "[농구 · S등급(최상급)] Los Angeles Lakers vs Houston Rockets",
-      "detail": "NBA · 시작 12/30 12:40 | 핸디캡(2) 홈 | 1.925→1.775 (-7.8%) | 배트맨 1.5 (현재 1.82) vs 피나클 2.0 (차이 0.5점) · 컷오프 1.69 → 진입 가능",
-      "betman": {
-        "game_no": "0605",
-        "source": "matchpick_json",
-        "line": 1.5,
-        "pinn_line": 2.0,
-        "line_diff": 0.5,
-        "line_warn": false,
-        "odds": 1.82,
-        "cutoff": 1.69,
-        "verdict": "진입 가능"
-      }
-    },
-    {
-      "at": "12.30 11:40",
-      "level": "featured",
-      "title": "[축구 · S등급(최상급)] Leeds United vs 에버튼 (Everton)",
-      "detail": "잉글랜드 프리미어리그 (England - Premier League) · 시작 01/02 05:00 | 핸디캡(-1.5) 홈 | 3.57→3.26 (-8.7%) | 배트맨 3.03 이상일 때만 진입 (이하면 패스 · 예상 2.87)"
     }
   ],
   "injuries": [],
@@ -718,568 +717,9 @@
       "matchup": "울산모비 vs 한국가스",
       "diff": "기준 0.0→+2.5",
       "at": "2026-12-30 10:48 KST"
-    },
-    {
-      "no": "0669",
-      "league": "NBA",
-      "matchup": "디트피스 vs 뉴올펠리",
-      "diff": "-1차- | 승 (기존) 1.12 배 → (변경) 1.15 배 | 패 (기존) 4.33 배 → (변경) 3.94 배",
-      "at": "2026-12-31 07:53 KST"
     }
   ],
   "games": [
-    {
-      "no": "0669",
-      "time": "12.31(목) 09:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "디트피스",
-      "away": "뉴올펠리",
-      "matchup": "디트피스 vs 뉴올펠리",
-      "single_ok": false,
-      "history": "-1차- | 승 (기존) 1.12 배 → (변경) 1.15 배 | 패 (기존) 4.33 배 → (변경) 3.94 배",
-      "odds": {
-        "win": 1.15,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 3.94,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0670",
-      "time": "12.31(목) 09:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -9.5",
-      "line": "-9.5",
-      "home": "디트피스",
-      "away": "뉴올펠리",
-      "matchup": "디트피스 vs 뉴올펠리",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.74,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.82,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0671",
-      "time": "12.31(목) 09:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 217.5",
-      "line": "217.5",
-      "home": "디트피스",
-      "away": "뉴올펠리",
-      "matchup": "디트피스 vs 뉴올펠리",
-      "single_ok": false,
-      "history": "-1차- | U/O (기존) U 221.5 → (변경) U 217.5",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.76,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0672",
-      "time": "12.31(목) 09:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "디트피스",
-      "away": "뉴올펠리",
-      "matchup": "디트피스 vs 뉴올펠리",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0673",
-      "time": "12.31(목) 09:30",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "토론랩터",
-      "away": "워싱위저",
-      "matchup": "토론랩터 vs 워싱위저",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.2,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 3.44,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0674",
-      "time": "12.31(목) 09:30",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -8.5",
-      "line": "-8.5",
-      "home": "토론랩터",
-      "away": "워싱위저",
-      "matchup": "토론랩터 vs 워싱위저",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.84,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.72,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0675",
-      "time": "12.31(목) 09:30",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 219.5",
-      "line": "219.5",
-      "home": "토론랩터",
-      "away": "워싱위저",
-      "matchup": "토론랩터 vs 워싱위저",
-      "single_ok": false,
-      "history": "-1차- | U/O (기존) U 221.5 → (변경) U 219.5",
-      "odds": {
-        "win": 1.78,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.78,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0676",
-      "time": "12.31(목) 09:30",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "토론랩터",
-      "away": "워싱위저",
-      "matchup": "토론랩터 vs 워싱위저",
-      "single_ok": false,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0677",
-      "time": "12.31(목) 10:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "시카불스",
-      "away": "보스셀틱",
-      "matchup": "시카불스 vs 보스셀틱",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 5.55 배 → (변경) 4.85 배 | 패 (기존) 1.06 배 → (변경) 1.09 배",
-      "odds": {
-        "win": 4.85,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.09,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0678",
-      "time": "12.31(목) 10:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H +11.5",
-      "line": "+11.5",
-      "home": "시카불스",
-      "away": "보스셀틱",
-      "matchup": "시카불스 vs 보스셀틱",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.82,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.74,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0679",
-      "time": "12.31(목) 10:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 226.5",
-      "line": "226.5",
-      "home": "시카불스",
-      "away": "보스셀틱",
-      "matchup": "시카불스 vs 보스셀틱",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.76,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0680",
-      "time": "12.31(목) 10:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "시카불스",
-      "away": "보스셀틱",
-      "matchup": "시카불스 vs 보스셀틱",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0681",
-      "time": "12.31(목) 11:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "피닉선즈",
-      "away": "필라76s",
-      "matchup": "피닉선즈 vs 필라76s",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.48,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 2.23,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0682",
-      "time": "12.31(목) 11:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H -3.5",
-      "line": "-3.5",
-      "home": "피닉선즈",
-      "away": "필라76s",
-      "matchup": "피닉선즈 vs 필라76s",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.77,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.79,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0683",
-      "time": "12.31(목) 11:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 220.5",
-      "line": "220.5",
-      "home": "피닉선즈",
-      "away": "필라76s",
-      "matchup": "피닉선즈 vs 필라76s",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.76,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0684",
-      "time": "12.31(목) 11:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "피닉선즈",
-      "away": "필라76s",
-      "matchup": "피닉선즈 vs 필라76s",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0685",
-      "time": "12.31(목) 11:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "유타재즈",
-      "away": "뉴욕닉스",
-      "matchup": "유타재즈 vs 뉴욕닉스",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 2.54,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.37,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0686",
-      "time": "12.31(목) 11:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H +5.5",
-      "line": "+5.5",
-      "home": "유타재즈",
-      "away": "뉴욕닉스",
-      "matchup": "유타재즈 vs 뉴욕닉스",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.74,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.82,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0687",
-      "time": "12.31(목) 11:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 227.5",
-      "line": "227.5",
-      "home": "유타재즈",
-      "away": "뉴욕닉스",
-      "matchup": "유타재즈 vs 뉴욕닉스",
-      "single_ok": true,
-      "history": "-1차- | U (기존) 1.81 배 → (변경) 1.76 배 | O (기존) 1.75 배 → (변경) 1.80 배",
-      "odds": {
-        "win": 1.76,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0688",
-      "time": "12.31(목) 11:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "유타재즈",
-      "away": "뉴욕닉스",
-      "matchup": "유타재즈 vs 뉴욕닉스",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0689",
-      "time": "12.31(목) 12:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "normal",
-      "bet_label": "일반",
-      "line": "",
-      "home": "골든워리",
-      "away": "휴스로케",
-      "matchup": "골든워리 vs 휴스로케",
-      "single_ok": true,
-      "history": "-1차- | 승 (기존) 3.15 배 → (변경) 2.30 배 | 패 (기존) 1.24 배 → (변경) 1.45 배",
-      "odds": {
-        "win": 2.3,
-        "win_dir": "down",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.45,
-        "lose_dir": "up"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0690",
-      "time": "12.31(목) 12:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "handicap",
-      "bet_label": "H +3.5",
-      "line": "+3.5",
-      "home": "골든워리",
-      "away": "휴스로케",
-      "matchup": "골든워리 vs 휴스로케",
-      "single_ok": true,
-      "history": "-1차- | 핸디 (기존) H +7.5 → (변경) H +3.5 | 승 (기존) 1.74 배 → (변경) 1.84 배 | 패 (기존) 1.82 배 → (변경) 1.72 배",
-      "odds": {
-        "win": 1.84,
-        "win_dir": "up",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.72,
-        "lose_dir": "down"
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0691",
-      "time": "12.31(목) 12:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "total",
-      "bet_label": "U 220.5",
-      "line": "220.5",
-      "home": "골든워리",
-      "away": "휴스로케",
-      "matchup": "골든워리 vs 휴스로케",
-      "single_ok": true,
-      "history": "-1차- | U/O (기존) U 219.5 → (변경) U 220.5",
-      "odds": {
-        "win": 1.79,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.77,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
-    {
-      "no": "0692",
-      "time": "12.31(목) 12:00",
-      "league": "NBA",
-      "sport": "basketball",
-      "bet_type": "sum",
-      "bet_label": "SUM",
-      "line": "",
-      "home": "골든워리",
-      "away": "휴스로케",
-      "matchup": "골든워리 vs 휴스로케",
-      "single_ok": true,
-      "history": "",
-      "odds": {
-        "win": 1.8,
-        "win_dir": "",
-        "draw": null,
-        "draw_dir": "",
-        "lose": 1.8,
-        "lose_dir": ""
-      },
-      "status": "경기전"
-    },
     {
       "no": "0693",
       "time": "12.31(목) 17:00",
